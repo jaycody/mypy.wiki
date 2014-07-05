@@ -1,5 +1,5 @@
 ##mypy wiki
-because the README was becoming too long
+because the README was too long
 _________________________
 
 ###[[python gongfu]]
