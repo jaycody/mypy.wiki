@@ -10,10 +10,11 @@ __________________
 * [The Cost of (Not) Testing Software]
 * [Good to Great Python Reads] - a list by jesse noller
 
-#####Tutorials
+#####Tutorials and  Classes
 * [Crash Into Python]
+* [Intro to Algorithms - with Python]
 
-
+[Intro to Algorithms - with Python]:http://courses.csail.mit.edu/6.006/spring11/notes.shtml
 [Crash Into Python]:http://stephensugden.com/crash_into_python/
 [Good to Great Python Reads]:http://jessenoller.com/good-to-great-python-reads/
 [The Cost of (Not) Testing Software]:http://jessenoller.com/blog/2008/09/17/the-cost-of-not-testing-software
