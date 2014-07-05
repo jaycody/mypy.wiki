@@ -21,5 +21,17 @@ ____________________________
 - supports continuos integration (CI)
 - thoughtless execution (automated)
 - pinpoint broken commit
-- shorten the feedback loop
+- **shorten the feedback loop**
 - saves money
+
+_____________________
+
+####[The Cost of (Not) Testing Software]
+
+
+####[Good to Great Python Reads] - a list by jesse noller
+
+
+
+[Good to Great Python Reads]:http://jessenoller.com/good-to-great-python-reads/
+[The Cost of (Not) Testing Software]:http://jessenoller.com/blog/2008/09/17/the-cost-of-not-testing-software
