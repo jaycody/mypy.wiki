@@ -4,8 +4,7 @@ _________________________
 
 ###[[python gongfu]]
 ###[[python testing]]
+###[[style guide]]
 ###[[misc]]
-###[[definitions]]
 ###[[references]]
-
 
