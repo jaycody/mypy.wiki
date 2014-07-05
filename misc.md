@@ -26,6 +26,17 @@ if __name__ == '__main__':
 	numSided = 5
 	wait_for_user()
 ```
+______________________
+
+####the help utility ==> help()
+- to start the help utility:
+	- type help() in the interpreter
+- enter the name of any module 
+- **to call help on a function from the interpreter**
+>
+```
+help(moduleFoo.functionFoo)
+```
 
 _______________________
 
