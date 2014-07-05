@@ -16,9 +16,17 @@ Then I see the expected number bus
 ```
 
 ####[robot framework]
+- robot IDE
 - acceptance testing framework
-- keyword driven
+- **keyword** driven
 - selenium plugins
+- installation:
+  - pip install robotframeworks
+- good at separating test cases from the test code.
+- simple test case
+  - user can create an account and login.  ACTION: create valid user.  
+- data drive the tests:
+  - Test Cases:  passwordsTooLong..  passwordsTooShort
 
 
 ____________________________
