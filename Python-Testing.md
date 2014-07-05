@@ -16,7 +16,7 @@ Then I see the expected number bus
 ```
 
 ####[robot framework]
-- robot IDE
+- [RIDE] - the test data editor for Robot Framework test data
 - acceptance testing framework
 - **keyword** driven
 - selenium plugins
@@ -51,3 +51,4 @@ _____________________
 [The Cost of (Not) Testing Software]:http://jessenoller.com/blog/2008/09/17/the-cost-of-not-testing-software
 
 [robot framework]:https://github.com/robotframework/robotframework
+[RIDE]:https://github.com/robotframework/RIDE/wiki
