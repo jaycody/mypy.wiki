@@ -32,7 +32,7 @@ Then I see the expected number bus
 - Jenkins integration
 - [robot + selenium video tutorials]
 
-####[multi-mechanize]
+####[multi-mechanize] - performance test framework
 - scripts written similar to Martin's padospeed.  
 - only way to test scalalbitity and stability before your users do
 - what does it provide?
@@ -69,3 +69,4 @@ _____________________
 [robot framework]:https://github.com/robotframework/robotframework
 [RIDE]:https://github.com/robotframework/RIDE/wiki
 [robot + selenium video tutorials]:http://robotframework.org/#documentation
+[multi-mechanize]:http://testutils.org/multi-mechanize/
