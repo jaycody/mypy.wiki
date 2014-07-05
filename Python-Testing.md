@@ -28,6 +28,7 @@ Then I see the expected number bus
 - data drive the tests:
   - Test Cases:  passwordsTooLong..  passwordsTooShort
 - Jenkins integration
+- [robot + selenium video tutorials]
 
 ____________________________
 ###MISC
@@ -52,3 +53,4 @@ _____________________
 
 [robot framework]:https://github.com/robotframework/robotframework
 [RIDE]:https://github.com/robotframework/RIDE/wiki
+[robot + selenium video tutorials]:http://robotframework.org/#documentation
