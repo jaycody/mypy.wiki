@@ -3,13 +3,15 @@
 - [PEP 8] 	- Style Guide for Python Code
 	- A foolish consistency is the hobgoblin of little minds 
 
+#####Articles, Blogs, Books
 * [The Cost of (Not) Testing Software]
-
-
 * [Good to Great Python Reads] - a list by jesse noller
 
+#####Tutorials
+* [Crash Into Python]
 
 
+[Crash Into Python]:http://stephensugden.com/crash_into_python/
 [Good to Great Python Reads]:http://jessenoller.com/good-to-great-python-reads/
 [The Cost of (Not) Testing Software]:http://jessenoller.com/blog/2008/09/17/the-cost-of-not-testing-software
 
