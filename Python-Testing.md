@@ -3,6 +3,8 @@ methods and frameworks
 ______________________
 
 ###Test Frameworks
+####doctest
+####unittest
 ####nose
 
 ####lettuce
@@ -29,6 +31,19 @@ Then I see the expected number bus
   - Test Cases:  passwordsTooLong..  passwordsTooShort
 - Jenkins integration
 - [robot + selenium video tutorials]
+
+####[multi-mechanize]
+- scripts written similar to Martin's padospeed.  
+- only way to test scalalbitity and stability before your users do
+- what does it provide?
+  - report genration
+  - graphs
+  - aggregrates statistics
+  - easily scalable
+  - pure python
+- setup the config.cfg file
+  - run_time, rampup, results_ts_interval, progress_bar, xml_report
+- performance trend feedback from JENKINS
 
 ____________________________
 ###MISC
