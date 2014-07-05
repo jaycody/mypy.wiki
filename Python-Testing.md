@@ -15,6 +15,12 @@ When I compute the bar of foo
 Then I see the expected number bus
 ```
 
+####[robot framework]
+- acceptance testing framework
+- keyword driven
+- selenium plugins
+
+
 ____________________________
 ###MISC
 ####benefits of test execution from the source tree
@@ -35,3 +41,5 @@ _____________________
 
 [Good to Great Python Reads]:http://jessenoller.com/good-to-great-python-reads/
 [The Cost of (Not) Testing Software]:http://jessenoller.com/blog/2008/09/17/the-cost-of-not-testing-software
+
+[robot framework]:https://github.com/robotframework/robotframework
