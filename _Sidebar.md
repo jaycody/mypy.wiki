@@ -1,4 +1,4 @@
-[[mypy wiki]]
+[[home]]
 
 * [[python gongfu]]  
 * [[python testing]]
