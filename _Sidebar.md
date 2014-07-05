@@ -1,2 +1,2 @@
 [[home]]  
-  [[Python Testing]]
+[[Python Testing]]
