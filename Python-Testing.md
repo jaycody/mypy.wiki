@@ -31,6 +31,8 @@ Then I see the expected number bus
   - Test Cases:  passwordsTooLong..  passwordsTooShort
 - Jenkins integration
 - [robot + selenium video tutorials]
+- rebot plugin aggregates all reporting feedback
+
 
 ####[multi-mechanize] - performance test framework
 - scripts written similar to Martin's padospeed.  
