@@ -1,0 +1,64 @@
+##Misc
+
+####Development Plan, Generic
+1. Start by writing a small program with no function definitions
+2. Once the program is working, **encapsulate** it in a function and give it a name
+3. **Generalize** the function by giving it appropriate parameters
+4. Repeat steps 1-3 until you have a set of working functions
+5. Refactor
+
+___________________
+
+####Run as SCRIPT or MODULE ==> a self-check
+- the following tests whether the code is running on it's own or if it's being imported.  
+- if running as a script, then the code in the conditional (the test code) will run.
+- if imported, then the test script remains dormant  
+
+>
+```
+if __name__ == '__main__':
+	"""test whether code is running as script or as import.
+	Remains silent if being imported.  Instanciates the following code if running as script
+	"""
+	world = NasWorld()
+	nas = rapper()
+	nas.delay = 0.0001
+	numSided = 5
+	wait_for_user()
+```
+
+_______________________
+
+####Adding Command Line Arguments with argv
+- ex
+
+```
+# gets argv from command line  
+import sys  
+# helps loops through argvs  
+import fileinput  
+ 
+def getDimension(argvIndex):  
+	'''takes commnad line arg for number of sides of polygon.  
+	When no input present, uses default num of sides  
+	'''  
+  
+	if argvIndex+1 > len(sys.argv):  
+		return 25  
+		
+	else:  
+		dimension = int(sys.argv[argvIndex])  
+		#print dimension  
+		return dimension  
+  
+d = getDimension(1)  
+print d  
+print "variable type = ", type(d)  
+
+#check the range  
+for i in range(len(sys.argv)):
+	print sys.argv[i]
+lengthArgsArray = len(sys.argv)
+print lengthArgsArray
+
+```
