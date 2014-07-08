@@ -9,6 +9,19 @@
 
 ___________________
 
+####Incremental Development with
+```
+sys.exit(0)
+```
+- don't do it!  Don't write the entire script all at once!
+- instead, develop incrementally:
+	1. identify **milestones**
+	2. print the data structures at **that** point
+	3. use sys.exit(0) so the program doesn't run beyond that milestone
+- once the milestone code is working, move on to the next milestone by advancing the sys.exit(0)
+
+___________________
+
 ####Run as SCRIPT or MODULE ==> a self-check
 - the following tests whether the code is running on it's own or if it's being imported.  
 - if running as a script, then the code in the conditional (the test code) will run.
