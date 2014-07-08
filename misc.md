@@ -28,15 +28,66 @@ if __name__ == '__main__':
 ```
 ______________________
 
-####the help utility ==> help()
-- to start the help utility:
-	- type help() in the interpreter
-- enter the name of any module 
-- **to call help on a function from the interpreter**
->
+####Accessing the Doc String with **help()** AND **.__doc__**
+1. the help utility ==> **help()**
+
 ```
 help(moduleFoo.functionFoo)
 ```
+
+2. the **.__doc__ attribute
+
+```
+import moduleFoo
+print moduleFoo.functionFoo.__doc__
+```
+
+- the .__doc__ attribute is what python scripts use to access functions in other moduels
+- it is an attribute because everything in python is an object
+- functions and attributes become available once the module is imported
+- **import the search path** to import all the functions and attributes in the python path.  Do so by importing the sys module
+
+```
+import sys
+sys.path
+```
+
+
+______________________
+
+####Using _typ_, _str_, _dir_, and other built in functions
+- **type**  => returns data type
+```
+type(1)
+<type 'int'>
+```
+
+- **str**  => coerces data into a string
+```
+str(1)
+'1'
+```
+
+- **dir** ==> returns a list of the attributes and methods of any object:  modules, functions, strings, lists, dictionaries
+- calling dir on a module returns all the attributes, including __doc__ and __name__
+```
+li = []
+dir(li)
+
+d = {}
+dir(d)
+
+import moduleFoo
+dir(moduleFoo)
+```
+- **callable** ==> this function takes any object and returns true if the object is callable or false if not
+```
+import drawShape
+callable (drawShape.getShapeType)
+True
+```
+
+
 
 _______________________
 
