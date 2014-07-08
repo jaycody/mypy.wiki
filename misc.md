@@ -48,14 +48,14 @@ ______________________
 help(moduleFoo.functionFoo)
 ```
 
-2. the **.__doc__ attribute
+2. the **.__doc__** attribute
 
 ```
 import moduleFoo
 print moduleFoo.functionFoo.__doc__
 ```
 
-- the .__doc__ attribute is what python scripts use to access functions in other moduels
+- the .__doc__ attribute is what python scripts use to access functions in other modules 
 - it is an attribute because everything in python is an object
 - functions and attributes become available once the module is imported
 - **import the search path** to import all the functions and attributes in the python path.  Do so by importing the sys module
@@ -112,8 +112,36 @@ dir(__builtin__)
 
 ________________________
 
-####get object references with **getattr**
-- [Dive Into Python](http://www.diveintopython.net/power_of_introspection/getattr.html)
+####get object attributes with **getattr(object, "attribute")**
+- from [Dive Into Python](http://www.diveintopython.net/power_of_introspection/getattr.html)
+- Get **attributes** from objects and modules
+- **getattr** is an incredibly useful built-in function that returns any attribute of any object or modules
+- get attribute method from an object instance
+```
+getattr(object, "attribute")
+# is functionally equivalent to:
+object.attribute
+```
+- if the object is a module, then 'attribute' can be anything defined by the module (function, class, or global variable)
+```
+getattr(moduleFoo, "functionBar")
+getattr(moduleFoo, "globalVariableBar")
+getattr(moduleFoo, "classBar")
+```
+- example
+```
+# in textReader.py exists globabl variable
+attrTestVariable = 109.0
+
+# import the textReader module, then use getattr to extract variable info
+import textReader
+getattr(textReader, "attrTestVariable")
+
+109.0
+```
+
+
+
 
 
 
