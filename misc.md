@@ -86,6 +86,21 @@ import drawShape
 callable (drawShape.getShapeType)
 True
 ```
+________________________
+
+####the **__builtin__** function
+- all python's built in functions are stored in this module
+  - str, dir, __name__, callable(), help(), etc
+- use in conjunction with the **info** function
+```
+import __builtin__
+dir(__builtin__)
+```
+
+________________________
+
+####get object references with **getattr**
+- [Dive Into Python](http://www.diveintopython.net/power_of_introspection/getattr.html)
 
 
 
