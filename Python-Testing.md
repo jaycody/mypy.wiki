@@ -4,7 +4,16 @@ ______________________
 
 ###Test Frameworks
 ####doctest
-####unittest
+####[unittest]
+- Unit Testing Framework
+    - test fixture - represents prep needed to perform one or more tests
+    - test case - smallest unit of testing
+    - test suite - implmented with TestSuite class
+    - test runner - executes the test and provides the feedback
+    - to list all command line options:
+```
+python -m unittest -h
+```
 ####nose
 
 ####lettuce
@@ -72,3 +81,4 @@ _____________________
 [RIDE]:https://github.com/robotframework/RIDE/wiki
 [robot + selenium video tutorials]:http://robotframework.org/#documentation
 [multi-mechanize]:http://testutils.org/multi-mechanize/
+[unittest]:https://docs.python.org/2/library/unittest.html
