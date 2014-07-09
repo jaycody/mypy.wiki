@@ -2,6 +2,37 @@
 
 _____________
 
+####pylint in SublimeText - the StyleGuide Enforcer
+- detects syntax and style issues
+- disable specific rules (3 ways)
+	1. line by line disable
+	```
+	varFoo     = 1.21 # pylint: disable=C0326
+	```
+	2. disable for entire module
+	```
+	import os
+	import sys
+
+	globalVar = bar
+
+	# pylint: disable=C0326
+	```
+	3. globally for all python docs via 
+	```
+	Pylinter.sublime-settings
+	```
+
+__________________________________
+
+####DASH for SublimeText!!
+- instant documentation for all things Python and everything else
+- in sublime text, highlight a python term and select CNTROL + 'h'
+- BOOM
+
+_________________________________
+
+
 ####Docstring Conventions:
 
 - "A universal convention supplies all of maintainability, clarity, consistency, and a foundation for good programming habits too..."
