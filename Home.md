@@ -33,9 +33,3 @@ _________________________
 [Test Frameworks]:https://github.com/jayjaycody/mypy/wiki/Python-Testing#test-frameworks
 [Development Plan]:https://github.com/jayjaycody/mypy/wiki/misc#development-plan-generic
 [nose]:https://github.com/jayjaycody/mypy/wiki/Python-Testing#nose
-
-###[[python gongfu]]
-###[[python testing]]
-###[[style guide]]
-###[[misc]]
-###[[references]]
