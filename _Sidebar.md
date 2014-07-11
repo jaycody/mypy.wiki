@@ -1,6 +1,13 @@
 [[home]]
 
 * [[python gongfu]]  
+* [[pyhelp]]
+  * [[strings]]
+  * [[lists]]
+  * [[tuples]]
+  * [[dicts]]
+  * [[search and iterate]]
+  * [[file objects]]
 * [[python testing]]
   * [Test Frameworks]
     * [nose]
