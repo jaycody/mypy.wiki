@@ -22,6 +22,13 @@ sys.exit(0)
 
 ___________________
 
+####The '-tt' Flag
+- detects issues betweens tabs and spaces
+- placed in the #! /usr/bin/env python  -tt
+- '-tt' will hault the program if detects combination of tabs and spaces
+
+_____________________________
+
 ####Run as SCRIPT or MODULE ==> a self-check
 - the following tests whether the code is running on it's own or if it's being imported.  
 - if running as a script, then the code in the conditional (the test code) will run.
