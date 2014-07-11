@@ -3,6 +3,7 @@ because the README was too long
 _________________________
 
 ####[[python gongfu]]  
+
 ####[[pyhelp]]
 * [strings]
 * [lists]
@@ -10,15 +11,19 @@ _________________________
 * [dicts]
 * [search and iterate]
 * [file objects]
-####[[python testing]]
-* [Test Frameworks]
-  * [nose]
-  * [lettuce]
+
+####[[python testing]]  
+* [Test Frameworks]  
+  * [nose]  
+  * [lettuce]  
   * [robot framework]
     * [RIDE]
+
 ####[[style guide]]
+
 ####[[misc]]
 * [Development Plan]
+
 ####[[references]]
 
 
