@@ -42,15 +42,15 @@ listOfStringElements = s.split()              # Splits on empty space
 
 # OR 
 
-listOfStringElements = s.split("splitter")    # Splits on arugment (eg ",")
+listOfStringElements = s.split("splitter")    # Splits on argument (eg ",")
 ```
 
 - Swaps parts of strings.  **Returns new string**
 ```
-s.replace('old string' , 'with new string')   # 
+s.replace('old string' , 'with new string')   
 ```
 
-- Changes the letter casing and **returns new string.**  Does NOT alter actual string (unlike list.reverse())
+- Changes casing and **returns new string.**  Does NOT alter actual string (unlike list.reverse())
 ```
 newString = s.lower()
 
@@ -60,13 +60,12 @@ newString = s.upper()
 ```
 
 #####search within a string
-- **returns index** locating the first letter of sub string
-    - returns -1 if not found
+- **returns index** locating the first letter of sub string 
 ```
-index = s.find('foo')  
+index = s.find('foo')  						# returns -1 if not found
 ```
 
-- conditional **returns boolean**
+- Conditionals - **Returns boolean**
 ```
 if "foo" in s:
 	# do this
