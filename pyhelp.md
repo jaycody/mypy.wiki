@@ -27,13 +27,16 @@ chmod +x myscript.py
 ```
 
 ###strings:
-#####create empty string:
 ```
 s = ""
 ```
+
 #####string funcitons:  (strip, split, replace, upper, lower)
-- s.strip() 
-	- **returns new string** with the whitespace stripped from beginning and end of the string
+- **returns new string** with the whitespace stripped from beginning and end of the string
+```
+s.strip() 
+```
+
 - s.split() OR s.split("splitter")
 	- **returns a new list**
 	- splits a string at argument
