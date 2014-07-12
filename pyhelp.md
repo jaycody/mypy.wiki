@@ -197,6 +197,7 @@ value = d['key']           # retuns value for specified key
 #####iterate through dict:
 
 - Iterates through dict, prints all keys  
+
 >
 ```
 for key in d.keys():  
@@ -204,6 +205,7 @@ for key in d.keys():
 ```
 
 - Iterates through dict, prints keys in sorted order  
+
 >
 ```
 for key in sorted(d.keys()): 
@@ -211,6 +213,7 @@ for key in sorted(d.keys()):
 ```
 
 - Iterates through sorted key/value tuples.  Prints tuple as key/value pair  
+
 >
 ```
 for pair in sorted(d.items()): 
@@ -218,6 +221,7 @@ for pair in sorted(d.items()):
 ```
 
 - Iterates through sorted keys.  Prints key and value  
+
 >
 ```
 for key in sorted(d.keys()):  
