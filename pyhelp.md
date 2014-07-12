@@ -44,6 +44,7 @@ s = ""
 
 #####slice syntax
 >a handy way to refer to sub-parts of sequences -- typically strings and lists.
+
 ```
 s[start:end]   # up to but NOT including the end.
 ```
