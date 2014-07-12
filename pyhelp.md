@@ -219,12 +219,9 @@ for key in sorted(d.keys()):
 	print "key: ", key, "--> ", d[key]
 ```
  
-#####query to avoid 'KeyError' (use conditional or .get syntax)
->3 responses to queries for non-existent keys
-
+#####query to avoid 'KeyError' when queried key is absent
+- Regular query throws "KeyError: 'z'"
 ```
-# 1. Regular query throws "KeyError: 'z'"
-
 value = d['z']
 
 Traceback (most recent call last):
@@ -232,16 +229,14 @@ Traceback (most recent call last):
 KeyError: 'c'
 ```
 
+- Conditional avoids KeyError by first checking for key's presence 
 ```
-# 2. Conditional avoids KeyError by first checking for key's presence 
-
 if 'z' in d: 
 	value = dict['z']
 ```
 
+- Dot-get syntax avoids KeyError AND Returns 'None' when key is missing
 ```
-# 3. Dot-get syntax avoids KeyError AND Returns 'None'
-
 value = d.get('z')  			  
 ```
 
