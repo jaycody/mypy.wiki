@@ -4,7 +4,7 @@ ____________________
 
 
 - [strings](https://github.com/jayjaycody/mypy/wiki/pyhelp#strings)
-- [lists]
+- [lists](https://github.com/jayjaycody/mypy/wiki/pyhelp#lists)
 - [dicts]
 - [tuples]
 - [search and iterate]
@@ -300,5 +300,4 @@ fileOjbect.close()
 ```
 
 --------------------------------
-
 
