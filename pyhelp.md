@@ -3,7 +3,7 @@
 ____________________
 
 
-- [strings]
+- [strings](https://github.com/jayjaycody/mypy/wiki/pyhelp#strings)
 - [lists]
 - [dicts]
 - [tuples]
@@ -300,6 +300,5 @@ fileOjbect.close()
 ```
 
 --------------------------------
-
 
 
