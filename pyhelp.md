@@ -70,40 +70,56 @@ s[start:end]   # up to but NOT including the end.
 ```
 l = []
 ```
+
+#####query:
+```
+element = l[0]  # returns element at specified index
+
+listSlice = l[0:10]  # returns slice of list
+```
+
+#####assign:
+```
+l[index] = element    # assigns element to specified location in list  
+
+l[0:5] = element      # assigns to each index of list the value of index iterated in element.  must be an iterable variable
+				      # changes list to ==> ['s', 't', 'r', 'i', 'n', 'g']
+				      # does not return list
+```
+
 #####list functions:
-- l.append(value)
-- l[0]  # returns element at specified index
-- l[0:10]  # returns slice of list
-- l.pop(index)   # 
-	- removes AND returns element at specified index (note:  this is a function call and does not warrant brackets)
-- l.append(item)  #changes the list by adding item to the end
-- l.insert(index, item) # changes the list by adding item to specific spot
+- l.reverse() # **Does NOT return new list.**  Permanently the list
 - l1.extend(l2)  # changes the first list by extending list1 by list2
     - same as l1 = l1 + l2
-- l.remove('item')  # Removes the first instance of itemFoo it finds.  **does not return**
+- l.insert(index, item) # changes the list by adding item to specific spot
+- l.append(element)  #changes the list by adding item to the end
+- l.index(element)  # **returns index** of item
+- l.remove(element)  # Removes the first instance of itemFoo it finds.  **does not return**
 - l.pop(index)  # FINDS, REMOVES, and RETRIEVES item at index foo  **returns items**
-- l.index('item')  # **returns index** of item
-- l[0:5] = 'string'  # must be an iterable variable, so ints must be converted later
-    - replaces All with ONE
-- l.reverse() # actually reverse permanently the list
+
 
 #####join ==> glues together the elements of a list
 ```
-" ".join(list) # **returns a string** made by joining the string elements together with whatever's in quotes
+s = " ".join(list) # **returns a string** made by joining the string elements together with whatever's in quotes
 ```
 
 #####split ==> splits a string along specified clevage, **returns a list** of the individual parts
 ```
-stringFoo.split(":")   # splits a string and **returns a list** of individual items from that string
-stringBar.split()      # empty set splits at blank spaces **returns list**
+l = stringFoo.split(":")   # splits a string and **returns a list** of individual items from that string
+l = stringBar.split()      # empty set splits at blank spaces **returns list**
 ```
 
-#####sorted lists
-- ascending or reversed alpahnumeric
+#####sort
+- alphanumeric sort (ascending or reversed)
 ```
 sortedList = sorted(listToSort) 
 
 reveresSortedList = sorted(listToSort, reverse = True) 
+```
+
+- sort by python function (eg len())
+```
+sortedList = sorted(listToSort, key=len)
 ```
 
 - custom sort:
@@ -116,16 +132,48 @@ def myFunction(x):
 customSortedList = sorted(listToSort, key = myFunction(10))
 ```
 
+#####iteratation
+```
+for element in list:
+	# do this to each
+```
+
+#####search
+```
+if element in list: 
+	# then do this
+```
+
+
 ----------------------------------------
 
-----------dicts:
+###dicts:
+- creating dictionaries
+```
 d = {}
+# OR
 d = dict(key1=1, key2=2)
-d['a'] = 'value for key a'
+```
+
+- query keys, values or key/value pairs
+```
 d.items()  #list key / value pairs
+
 d.keys()  #list the keys
+
 d.values() #list the values only
-d['a'] # returns value for key 'a'
+```
+
+- assign value to key
+```
+d['key'] = 'value for key'
+```
+
+- return key's value
+```
+keyValue = d['key']
+```
+
 for key in d.keys():  print key
 for key in sorted(d.keys()): print "key = ", key
 d['newKey'] = 'create new key with syntax'
