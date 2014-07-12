@@ -187,7 +187,6 @@ listPairs = d.items()      # returns list of key/value tuples
 #####assign value to key:
 ```
 d['key'] = value           # Creates new key or overwrites existing key
-
 ```
 
 #####query key's value:
@@ -216,6 +215,7 @@ for key in sorted(d.keys()):
  
 #####query to avoid 'KeyError' (use conditional or .get syntax)
 >3 responses to queries for non-existent keys
+
 1. Regular query throws "KeyError: 'z'"
 ```
 value = d['z']
