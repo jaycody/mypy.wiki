@@ -73,21 +73,21 @@ list = []
 
 #####query a list:
 ```
-getElement = **list[index]**           # **returns element** from specified index
+getElement = list[index]           # **returns element** from specified index
 
-getElement = **list.pop(index)**       # **returns element** AND **removes element**
+getElement = list.pop(index)       # **returns element** AND **removes element**
 
-getIndex = **list.index(element)**     # **returns index** of item
+getIndex = list.index(element)     # **returns index** of item
 
-getSliceOfList = **list[0:10]**        # **returns list** sliced from range
+getSliceOfList = list[0:10]        # **returns list** sliced from range
 
 ```
 
 #####replace elements in list
 ```
-**list[index]** = element    # replaces single element at specified location in list  
+list[index] = element    # replaces single element at specified location in list  
 
-**list[0:5]** = element      # replaces all elements in index range with values from iterated element.
+list[0:5] = element      # replaces all elements in index range with values from iterated element.
 				      
 ```
 
