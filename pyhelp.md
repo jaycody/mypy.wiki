@@ -167,30 +167,29 @@ if element in list:
 ----------------------------------------
 
 ###dicts:
-- creating dictionaries
 ```
 d = {}
-# OR
+# or
 d = dict(key1=1, key2=2)
 ```
 
-- query keys, values or key/value pairs
+#####list keys, values or key/value pairs
 ```
-d.items()  #list key / value pairs
+listKeys = d.keys()       # returns list of keys
 
-d.keys()  #list the keys
+listValues = d.values()     # returns list of values
 
-d.values() #list the values only
-```
-
-- assign value to key
-```
-d['key'] = 'value for key'
+listPairs = d.items()      # returns list of key/value tuples
 ```
 
-- return key's value
+#####assign value to key
 ```
-keyValue = d['key']
+d['key'] = value       # Creates new key or overwrites existing key
+```
+
+#####query key's value
+```
+value = d['key']       # retuns value for specified key
 ```
 
 for key in d.keys():  print key
