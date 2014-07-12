@@ -31,50 +31,83 @@ s = ""
 ```
 
 #####string funcitons:  (strip, split, replace, upper, lower)
-- **returns new string** with the whitespace stripped from beginning and end of the string
+- Strips whitespace from begining and end.  **Returns new string**
 ```
-s.strip() 
+newString = s.strip() 
 ```
 
-- s.split() OR s.split("splitter")
-	- **returns a new list**
-	- splits a string at argument
-	- either at empty spaces when calling empty set or splits at specified arguments
-	- eg. split a string of words at the commas
-	```
-	s.split(",")
-	```
-- s.replace('old string' , 'with new string')   # **returns new string**
-- s.lower()
-- s.upper()
-	- **returns new string** but does not alter actual string (unlike list.reverse())
+- Splits string at argument.  **Returns a new list.**
+```
+listOfStringElements = s.split()              # Splits on empty space
+
+# OR 
+
+listOfStringElements = s.split("splitter")    # Splits on arugment (eg ",")
+```
+
+- Swaps parts of strings.  **Returns new string**
+```
+s.replace('old string' , 'with new string')   # 
+```
+
+- Changes the letter casing and **returns new string.**  Does NOT alter actual string (unlike list.reverse())
+```
+newString = s.lower()
+
+# OR
+
+newString = s.upper()
+```
 
 #####search within a string
-- s.find('foo')  
-	- **returns index** locating the first letter of sub string
+- **returns index** locating the first letter of sub string
     - returns -1 if not found
-- if "foo" in s:
-	- **returns boolean**
+```
+index = s.find('foo')  
+```
+
+- conditional **returns boolean**
+```
+if "foo" in s:
+	# do this
+```
 
 #####slice syntax
 >a handy way to refer to sub-parts of sequences -- typically strings and lists.
 
+- between index range
 ```
-s[start:end]   # up to but NOT including the end.
+newString = s[startIndex:endIndex]   # up to but NOT including final index
 ```
-- s[0:len(s)]
-- s[0:-1]  # 
-	- from zero to +n (ascends index from first letter to last letter
-	- from -1 to -n (descends index from last letter to first)
-- s[:]  # all
-- s[5:] # from index 5 on
 
-#####merge sliced strings
-- newString = string[5:9] + otherString[0:2]
+- between indexFoo and the end
+```	
+newString= s[index:len(s)]
 
-#####reverse string via slice
-- s[::-1]   # **returns a new string** reversed  (puts last index first)
+# or easier to use '-1' as the final index #
 
+newString = s[0:-1]
+```
+
+- between beginning and end
+```
+newString = s[:]  			# all
+```
+
+- from specific index to the end
+```
+newString = s[index:] 		# from index 5 on
+```
+
+#####merge sliced strings with concatination
+```
+newString = string[5:9] + otherString[0:2]
+```
+
+#####reverse a string
+```
+reversedString = s[::-1]  
+```
 
 
 ------------------------------------
