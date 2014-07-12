@@ -224,7 +224,7 @@ for key in sorted(d.keys()):
 >3 responses to queries for non-existent keys
 
 ```
-# Regular query throws "KeyError: 'z'"
+# 1. Regular query throws "KeyError: 'z'"
 
 value = d['z']
 
@@ -234,14 +234,14 @@ KeyError: 'c'
 ```
 
 ```
-# Conditional avoids KeyError by first confirming key's presence 
+# 2. Conditional avoids KeyError by first confirming key's presence 
 
 if 'z' in d: 
 	value = dict['z']
 ```
 
 ```
-# Dot-get syntax avoids KeyError AND Returns 'None'
+# 3. Dot-get syntax avoids KeyError AND Returns 'None'
 
 value = d.get('z')  			  
 ```
