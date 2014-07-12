@@ -294,10 +294,6 @@ listOfLines = f.readlines()     # Returns list of lines
 stringOfEntireText = f.read()          # Retuns file as one long string
 ```
 
-f = open('myLog.txt', 'r')
-for line in f:
-	f.readlines()   [or] f.read()   [or] print line
-
 - close a file object:
 ```
 fileOjbect.close()
