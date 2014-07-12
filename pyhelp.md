@@ -82,31 +82,31 @@ l = []
     - same as l1 = l1 + l2
 - l.remove('item')  # Removes the first instance of itemFoo it finds.  **does not return**
 - l.pop(index)  # FINDS, REMOVES, and RETRIEVES item at index foo  **returns items**
-- index = list.index('item')  # find index of the item in list
+- l.index('item')  # **returns index** of item
 - l[0:5] = 'string'  # must be an iterable variable, so ints must be converted later
     - replaces All with ONE
 - l.reverse() # actually reverse permanently the list
-- list = string.split(",") # split a string at commas and make a list of individual parts. returns the list.
-    - no arugment default = split along blank space
 
 #####join ==> glues together the elements of a list
 ```
 " ".join(list) # **returns a string** made by joining the string elements together with whatever's in quotes
 ```
 
-#####split ==> splits a string along specified clevage, returns a list containing the split up parts of the string
+#####split ==> splits a string along specified clevage, **returns a list** of the individual parts
 ```
-string.split(":")   # splits a string and **returns a list** of individual items from that string
-
+stringFoo.split(":")   # splits a string and **returns a list** of individual items from that string
+stringBar.split()      # empty set splits at blank spaces **returns list**
+```
 
 #####sorted lists
+- ascending or reversed alpahnumeric
 ```
-sortedList = sorted(listToSort)
+sortedList = sorted(listToSort) 
+
+reveresSortedList = sorted(listToSort, reverse = True) 
 ```
 
-```
-reveresSortedList = sorted(listToSort, reverse = True)
-```
+- custom sort:
 ```
 # 1) Define a function that specifies a custom sort order starting with specified key
 def myFunction(x):
