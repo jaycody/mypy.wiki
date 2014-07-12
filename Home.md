@@ -5,12 +5,11 @@ _________________________
 ####[[python gongfu]]  
 
 ####[[pyhelp]]
-* [strings]
-* [lists]
-* [tuples]
-* [dicts]
-* [search and iterate]
-* [file objects]
+- [strings](https://github.com/jayjaycody/mypy/wiki/pyhelp#strings)
+- [lists](https://github.com/jayjaycody/mypy/wiki/pyhelp#lists)
+- [dicts](https://github.com/jayjaycody/mypy/wiki/pyhelp#dicts)
+- [[tuples]]
+- [file objects](https://github.com/jayjaycody/mypy/wiki/pyhelp#file-objects)
 
 ####[[python testing]]  
 * [Test Frameworks]  
