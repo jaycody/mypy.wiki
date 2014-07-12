@@ -6,9 +6,8 @@ ____________________
 - [strings](https://github.com/jayjaycody/mypy/wiki/pyhelp#strings)
 - [lists](https://github.com/jayjaycody/mypy/wiki/pyhelp#lists)
 - [dicts](https://github.com/jayjaycody/mypy/wiki/pyhelp#dicts)
-- [tuples]
-- [search and iterate]
-- [file objects]
+- [[tuples]]
+- [file objects](https://github.com/jayjaycody/mypy/wiki/pyhelp#file-objects)
 
 ________________________________
 
