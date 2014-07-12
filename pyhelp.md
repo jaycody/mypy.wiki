@@ -223,26 +223,31 @@ for key in sorted(d.keys()):
 #####query to avoid 'KeyError' (use conditional or .get syntax)
 >3 responses to queries for non-existent keys
 
-1. Regular query throws "KeyError: 'z'"
 ```
+# Regular query throws "KeyError: 'z'"
+
 value = d['z']
 
 Traceback (most recent call last):
 	File "<stdin>", line 1, in <module>
 KeyError: 'c'
 ```
-2. Conditional avoids KeyError by first confirming key's presence 
+
 ```
+# Conditional avoids KeyError by first confirming key's presence 
+
 if 'z' in d: 
 	value = dict['z']
 ```
-3. Dot-get syntax avoids KeyError AND Returns 'None'
+
 ```
+# Dot-get syntax avoids KeyError AND Returns 'None'
+
 value = d.get('z')  			  
 ```
 
 
----------Loop over the keys in sorted order,
+#####Loop over the keys in sorted order,
 ## accessing each key/value
 ex--> for key in sorted(dict.keys()):
 		 print key, dict[key]
