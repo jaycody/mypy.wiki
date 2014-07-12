@@ -73,17 +73,17 @@ list = []
 
 #####query a list:
 ```
-getElement = list[index]           # **returns element** from specified index
+getElement = list[index]           # returns element from specified index
 
-getElement = list.pop(index)       # **returns element** AND **removes element**
+getElement = list.pop(index)       # returns element AND removes element
 
-getIndex = list.index(element)     # **returns index** of item
+getIndex = list.index(element)     # returns index of item
 
-getSliceOfList = list[0:10]        # **returns list** sliced from range
+getSliceOfList = list[0:10]        # returns list sliced from range
 
 ```
 
-#####replace elements in list
+#####replace elements in list:
 ```
 list[index] = element    # replaces single element at specified location in list  
 
@@ -94,48 +94,48 @@ list[0:5] = element      # replaces all elements in index range with values from
 #####add elements to list (insert, extend, append):
 ```
 list.insert(index, element) # Inserts element.  Changes the list by adding item to specific spot
- 							# Does not replace element.  **Does not return list**
+ 							# Does not replace element.  Does not return list
 
-list1.extend(list2)         # Extends list1 by list2.  **Does not return list**
+list1.extend(list2)         # Extends list1 by list2.  Does not return list
     				        # same as l1 = l1 + l2
 
-list.append(element)        # Adds element to end of list.  **Does not return a list**
+list.append(element)        # Adds element to end of list.  Does not return a list
 ```
 
 #####remove elements from list
 ```
-list.remove(element)        # Removes FIRST instance of element.  **does not return**
+list.remove(element)        # Removes FIRST instance of element.  does not return
 
-list.reverse()              # Permanently reverses list.  **Does NOT return new list.**
+list.reverse()              # Permanently reverses list.  Does NOT return new list.
 
-element = list.pop(index)   # FINDS, REMOVES, and RETURNS item at index foo  **returns items**
+element = list.pop(index)   # FINDS, REMOVES, and RETURNS item at index foo  returns items
 ```
 
 
 
 #####join ==> glues together the elements of a list into a single string
 ```
-stringedElements = " ".join(list)      # **returns a string** made by joining the string elements together with whatever's in quotes
+stringedElements = " ".join(list)      # returns a string made by joining the string elements together with whatever's in quotes
 ```
 
-#####split ==> splits a single string into elements of a list, **returns a list** of the individual parts
+#####split ==> splits a single string into elements of a list, returns a list of the individual parts
 ```
-listOfElements = stringFoo.split(":")  # splits a string and **returns a list** of individual items from that string
+listOfElements = stringFoo.split(":")  # splits a string and returns a list of individual items from that string
 
-listOfWords = stringBar.split()        # empty set splits at blank spaces **returns list**
+listOfWords = stringBar.split()        # empty set splits at blank spaces returns list
 ```
 
 #####sort list
 - sort alphanumerically  (ascending or reversed)
 ```
-sortedList = sorted(listToSort)                         # **returns new list**
+sortedList = sorted(listToSort)                         # returns new list
 
-reveresSortedList = sorted(listToSort, reverse = True)  # **returns new list**
+reveresSortedList = sorted(listToSort, reverse = True)  # returns new list
 ```
 
 - sort by python function (eg len())
 ```
-sortedList = sorted(listToSort, key=len)                # **returns new list** sorted according to python functions
+sortedList = sorted(listToSort, key=len)                # returns new list sorted according to python functions
 ```
 
 - custom sort list:
