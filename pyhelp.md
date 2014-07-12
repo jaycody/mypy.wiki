@@ -68,77 +68,96 @@ s[start:end]   # up to but NOT including the end.
 
 ###lists:
 ```
-l = []
+list = []
 ```
 
-#####query:
+#####query a list:
 ```
-element = l[0]  # returns element at specified index
+getElement = **list[index]**           # **returns element** from specified index
 
-listSlice = l[0:10]  # returns slice of list
-```
+getElement = **list.pop(index)**       # **returns element** AND **removes element**
 
-#####assign:
-```
-l[index] = element    # assigns element to specified location in list  
+getIndex = **list.index(element)**     # **returns index** of item
 
-l[0:5] = element      # assigns to each index of list the value of index iterated in element.  must be an iterable variable
-				      # changes list to ==> ['s', 't', 'r', 'i', 'n', 'g']
-				      # does not return list
+getSliceOfList = **list[0:10]**        # **returns list** sliced from range
+
 ```
 
-#####list functions:
-- l.reverse() # **Does NOT return new list.**  Permanently the list
-- l1.extend(l2)  # changes the first list by extending list1 by list2
-    - same as l1 = l1 + l2
-- l.insert(index, item) # changes the list by adding item to specific spot
-- l.append(element)  #changes the list by adding item to the end
-- l.index(element)  # **returns index** of item
-- l.remove(element)  # Removes the first instance of itemFoo it finds.  **does not return**
-- l.pop(index)  # FINDS, REMOVES, and RETRIEVES item at index foo  **returns items**
-
-
-#####join ==> glues together the elements of a list
+#####replace elements in list
 ```
-s = " ".join(list) # **returns a string** made by joining the string elements together with whatever's in quotes
+**list[index]** = element    # replaces single element at specified location in list  
+
+**list[0:5]** = element      # replaces all elements in index range with values from iterated element.
+				      
 ```
 
-#####split ==> splits a string along specified clevage, **returns a list** of the individual parts
+#####add elements to list (insert, extend, append):
 ```
-l = stringFoo.split(":")   # splits a string and **returns a list** of individual items from that string
-l = stringBar.split()      # empty set splits at blank spaces **returns list**
+list.insert(index, element) # Inserts element.  Changes the list by adding item to specific spot
+ 							# Does not replace element.  **Does not return list**
+
+list1.extend(list2)         # Extends list1 by list2.  **Does not return list**
+    				        # same as l1 = l1 + l2
+
+list.append(element)        # Adds element to end of list.  **Does not return a list**
 ```
 
-#####sort
-- alphanumeric sort (ascending or reversed)
+#####remove elements from list
 ```
-sortedList = sorted(listToSort) 
+list.remove(element)        # Removes FIRST instance of element.  **does not return**
 
-reveresSortedList = sorted(listToSort, reverse = True) 
+list.reverse()              # Permanently reverses list.  **Does NOT return new list.**
+
+element = list.pop(index)   # FINDS, REMOVES, and RETURNS item at index foo  **returns items**
+```
+
+
+
+#####join ==> glues together the elements of a list into a single string
+```
+stringedElements = " ".join(list)      # **returns a string** made by joining the string elements together with whatever's in quotes
+```
+
+#####split ==> splits a single string into elements of a list, **returns a list** of the individual parts
+```
+listOfElements = stringFoo.split(":")  # splits a string and **returns a list** of individual items from that string
+
+listOfWords = stringBar.split()        # empty set splits at blank spaces **returns list**
+```
+
+#####sort list
+- sort alphanumerically  (ascending or reversed)
+```
+sortedList = sorted(listToSort)                         # **returns new list**
+
+reveresSortedList = sorted(listToSort, reverse = True)  # **returns new list**
 ```
 
 - sort by python function (eg len())
 ```
-sortedList = sorted(listToSort, key=len)
+sortedList = sorted(listToSort, key=len)                # **returns new list** sorted according to python functions
 ```
 
-- custom sort:
+- custom sort list:
 ```
 # 1) Define a function that specifies a custom sort order starting with specified key
+
 def myFunction(x):
 	firstNum = str(x) #passed in from search function
 	return firstNum
+
 # 2) Call the custom sort inside the list(sort) function
+
 customSortedList = sorted(listToSort, key = myFunction(10))
 ```
 
-#####iteratation
+#####iteratate through list:
 ```
 for element in list:
 	# do this to each
 ```
 
-#####search
+#####search through list:
 ```
 if element in list: 
 	# then do this
