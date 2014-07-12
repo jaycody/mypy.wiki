@@ -102,15 +102,17 @@ list1.extend(list2)         # Extends list1 by list2.  Does not return list
 list.append(element)        # Adds element to end of list.  Does not return a list
 ```
 
-#####remove elements from list
+#####remove elements from list:
 ```
 list.remove(element)        # Removes FIRST instance of element.  does not return
-
-list.reverse()              # Permanently reverses list.  Does NOT return new list.
 
 element = list.pop(index)   # FINDS, REMOVES, and RETURNS item at index foo  returns items
 ```
 
+#####reverse list:
+```
+list.reverse()              # Permanently reverses list.  Does NOT return new list.
+```
 
 
 #####join ==> glues together the elements of a list into a single string
@@ -173,40 +175,72 @@ d = {}
 d = dict(key1=1, key2=2)
 ```
 
-#####list keys, values or key/value pairs
+#####list keys, values or key/value pairs:
 ```
-listKeys = d.keys()       # returns list of keys
+listKeys = d.keys()        # returns list of keys
 
-listValues = d.values()     # returns list of values
+listValues = d.values()    # returns list of values
 
 listPairs = d.items()      # returns list of key/value tuples
 ```
 
-#####assign value to key
+#####assign value to key:
 ```
-d['key'] = value       # Creates new key or overwrites existing key
-```
+d['key'] = value           # Creates new key or overwrites existing key
 
-#####query key's value
-```
-value = d['key']       # retuns value for specified key
 ```
 
-for key in d.keys():  print key
-for key in sorted(d.keys()): print "key = ", key
-d['newKey'] = 'create new key with syntax'
-for key in sorted(d.items()): print "key = %s  :: value = %s" % (key) # where type(key) = a tuple
-for key in sorted(d.keys()):  print "key: ", key, "--> ", d[key]
+#####query key's value:
+```
+value = d['key']           # retuns value for specified key
+```
 
- -------------printing dicts: 
- ex1 --> print dict['z']                  ## Throws KeyError if key 'z' is not present
- ex2 --> if 'z' in dict: print dict['z']  ## Avoids KeyError
- ex3 --> print dict.get('z')  			  ## returns 'None' (instead of throwing KeyError)
+#####iterate through dict:
+```
+# iterates through keys
+for key in d.keys():  
+	print key
 
- ---------Loop over the keys in sorted order,
-  ## accessing each key/value
- ex--> for key in sorted(dict.keys()):
-   		 print key, dict[key]
+# iterates through sorted keys
+for key in sorted(d.keys()): 
+	print "key = ", key
+
+# iterate through sorted key/value tuples.  Prints tuple as key/value pair
+for pair in sorted(d.items()): 
+	print "key = %s  :: value = %s" % (pair) 	# where type(pair) = a tuple
+
+# iterates through sorted keys.  Prints key and value
+for key in sorted(d.keys()):  
+	print "key: ", key, "--> ", d[key]
+```
+ 
+#####query to avoid 'KeyError' (use conditional or .get syntax)
+>3 responses to queries for non-existent keys
+1. Regular query throws "KeyError: 'z'"
+```
+value = d['z']
+
+Traceback (most recent call last):
+	File "<stdin>", line 1, in <module>
+KeyError: 'c'
+```
+
+2. Conditional avoids KeyError by first confirming key's presence 
+```
+if 'z' in d: 
+	value = dict['z']
+```
+
+3. Dot-get syntax avoids KeyError AND Returns 'None'
+```
+value = d.get('z')  			  
+```
+
+
+---------Loop over the keys in sorted order,
+## accessing each key/value
+ex--> for key in sorted(dict.keys()):
+		 print key, dict[key]
 
  --------Looping thru dicts:
  ##This loop syntax accesses the whole dict by looping
