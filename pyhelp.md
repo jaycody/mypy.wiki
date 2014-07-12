@@ -15,62 +15,106 @@ ________________________________
 
 
 ###strings:
-#####create a string
+#####create empty string:
 ```
 s = ""
 ```
-#####string funcitons:
+#####string funcitons:  (strip, split, replace, upper, lower)
 - s.strip() 
 	- **returns new string** with the whitespace stripped from beginning and end of the string
+- s.split() OR s.split("splitter")
+	- **returns a new list**
+	- splits a string at argument
+	- either at empty spaces when calling empty set or splits at specified arguments
+	- eg. split a string of words at the commas
+	```
+	s.split(",")
+	```
+- s.replace('old string' , 'with new string')   # **returns new string**
+- s.lower()
+- s.upper()
+	- **returns new string** but does not alter actual string (unlike list.reverse())
+
+#####search within a string
 - s.find('foo')  
 	- **returns index** locating the first letter of sub string
     - returns -1 if not found
-	- returns index where search terms begins s1.find('jason') returns index of first 'j'
-- s.lower() and s.upper()
-	- **returns new string** but does not alter actual string (unlike list.reverse())
+- if "foo" in s:
+	- **returns boolean**
+
 #####slice syntax
-- s[0:-1]
-string[:]
-string[5:]
-newString = string[5:9] + otherString[0:2]
-newSTring = string.replace('old string' , 'with new string')   #replace old string with new and return string
+>a handy way to refer to sub-parts of sequences -- typically strings and lists.
+```
+s[start:end]   # up to but NOT including the end.
+```
+- s[0:len(s)]
+- s[0:-1]  # 
+	- from zero to +n (ascends index from first letter to last letter
+	- from -1 to -n (descends index from last letter to first)
+- s[:]  # all
+- s[5:] # from index 5 on
+
+#####merge sliced strings
+- newString = string[5:9] + otherString[0:2]
+
+#####reverse string via slice
+- s[::-1]   # **returns a new string** reversed  (puts last index first)
+
+
+
 ------------------------------------
 
 
------------lists:
+###lists:
+```
 l = []
-l.append(value)
-l[0] = value
-l[0:10]
-l.pop(index)
-list.append(item)  #adds item to the end
-list.insert(index, item) # add item to specific spot
-list1.extend(list2)  # extend list1 by list2
-		- same as l1 = l1 + l2
-list.remove(item)  #first instance.  does not return
-list.pop(index)  # find and retrieve item at index foo
-index = list.index(item)  # find index of the item in list
-list[0:5] = 'string'  # must be an interable variable, so ints must be converted later
-			- replaces All with ONE
-list.reverse() # actually reverse permanently the list
-list.split(",") # split a string at commas and make a list of individual parts. returns the list.
-		- no arugment default = split along blank space
+```
+#####list functions:
+- l.append(value)
+- l[0]  # returns element at specified index
+- l[0:10]  # returns slice of list
+- l.pop(index)   # 
+	- removes AND returns element at specified index (note:  this is a function call and does not warrant brackets)
+- l.append(item)  #changes the list by adding item to the end
+- l.insert(index, item) # changes the list by adding item to specific spot
+- l1.extend(l2)  # changes the first list by extending list1 by list2
+    - same as l1 = l1 + l2
+- l.remove('item')  # Removes the first instance of itemFoo it finds.  **does not return**
+- l.pop(index)  # FINDS, REMOVES, and RETRIEVES item at index foo  **returns items**
+- index = list.index('item')  # find index of the item in list
+- l[0:5] = 'string'  # must be an iterable variable, so ints must be converted later
+    - replaces All with ONE
+- l.reverse() # actually reverse permanently the list
+- list = string.split(",") # split a string at commas and make a list of individual parts. returns the list.
+    - no arugment default = split along blank space
 
-----------join glues  parts | split strings
-" ".join(list) # returns a string made by joining the string elements together with whatever's in quotes
+#####join ==> glues together the elements of a list
+```
+" ".join(list) # **returns a string** made by joining the string elements together with whatever's in quotes
+```
 
-string.split(":")
-	-splits a string and returns a list of individual items from that string
----------------------------------------
+#####split ==> splits a string along specified clevage, returns a list containing the split up parts of the string
+```
+string.split(":")   # splits a string and **returns a list** of individual items from that string
 
------------sort
+
+#####sorted lists
+```
 sortedList = sorted(listToSort)
-reveresSortedList = sorted(listToSort, reverse = True)
+```
 
-customSortedList = sorted(listToSort, key = myfunction)  # where myFunction is 
-		- def myFunction():
-			firstNum = str(x) #passed in from search function
-			return firstNum
+```
+reveresSortedList = sorted(listToSort, reverse = True)
+```
+```
+# 1) Define a function that specifies a custom sort order starting with specified key
+def myFunction(x):
+	firstNum = str(x) #passed in from search function
+	return firstNum
+# 2) Call the custom sort inside the list(sort) function
+customSortedList = sorted(listToSort, key = myFunction(10))
+```
+
 ----------------------------------------
 
 ----------dicts:
