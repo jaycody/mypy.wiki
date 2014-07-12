@@ -13,6 +13,18 @@ ____________________
 ________________________________
 
 
+###Make Python Script Executable from anywhere:
+1. make script executable: 
+```
+chmod +x myscript.py
+```
+
+2. add **OCTOTHORPE** to script's first line
+    - '#'' + ! + path to python
+    - whereis python + env + space + python;
+```
+#! /usr/bin/env python"
+```
 
 ###strings:
 #####create empty string:
@@ -104,6 +116,10 @@ list.append(element)        # Adds element to end of list.  Does not return a li
 
 #####remove elements from list:
 ```
+del list[index]             # Deletes element at specific index
+
+del list[-2:]				# Delete last two elements.  works b/c lists are mutable, unlike strings
+
 list.remove(element)        # Removes FIRST instance of element.  does not return
 
 element = list.pop(index)   # FINDS, REMOVES, and RETURNS item at index foo  returns items
@@ -165,7 +181,6 @@ if element in list:
 	# then do this
 ```
 
-
 ----------------------------------------
 
 ###dicts:
@@ -195,25 +210,25 @@ value = d['key']           # retuns value for specified key
 ```
 
 #####iterate through dict:
-- Iterates through dict, prints all keys  
+- Iterates through keys  
 ```
 for key in d.keys():  
 	print key
 ```
 
-- Iterates through dict, prints keys in sorted order  
+- Iterates through **sorted** keys
 ```
 for key in sorted(d.keys()): 
 	print "key = ", key
 ```
 
-- Iterates through sorted key/value tuples.  Prints tuple as key/value pair  
+- Iterates through sorted key/value tuples.
 ```
 for pair in sorted(d.items()): 
 	print "key = %s  :: value = %s" % (pair) 	# where type(pair) = a tuple
 ```
 
-- Iterates through sorted keys.  Prints key and value  
+- Iterates through **sorted** keys.  Prints key/value pairs from tuple
 ```
 for key in sorted(d.keys()):  
 	print "key: ", key, "--> ", d[key]
@@ -249,67 +264,46 @@ if 'z' in d: 				# Checks for key first
 value = d.get('z')  		# Returns 'None'	  
 ```
 
+#####Deleting keys
+```
+del d['key1']
+```
 
-#####Loop over the keys in sorted order,
-## accessing each key/value
-ex--> for key in sorted(dict.keys()):
-		 print key, dict[key]
+________________________________
 
- --------Looping thru dicts:
- ##This loop syntax accesses the whole dict by looping
-  ## over the .items() tuple list, accessing one (key, value)
-  ## pair on each iteration.
- ex --> for k, v in dict.items(): print k, '>', v
-  				a > alpha    o > omega     g > gamma
+###file objects:
+```
+fileObject = open("filename.txt", 'r' | 'w' ) 
+```
 
- ---------DEL:  Deleting parts of lists and dicts:
-  var = 6
-  del var  # var no more!
-  
-  list = ['a', 'b', 'c', 'd']
-  del list[0]     ## Delete first element
-  del list[-2:]   ## Delete last two elements
-  print list      ## ['b']
-
-  dict = {'a':1, 'b':2, 'c':3}
-  del dict['b']   ## Delete 'b' entry
-  print dict      ## {'a':1, 'c':3}
-
------------file objects:
-fileObject = open("filename.txt", 'r' <or 'w'> ) 
-fileOjbect.close()
+#####Print Each Line, List all Lines, or String All words
+- open file and print each line
+```
 f = open('filename.txt', 'r')
-for line in f:  print line
+for line in f:  
+	print line    # Prints each line in the file
+```
 
-f.readlines() # returns a list of lines where \n (newline) is used as the split
-	- as opposed to split up a string by individual parts, this splits a file by each line on then newline '\n'
-	- returns the ENTIRE file into memory as a 'python list of lines' where each element in the list is a single line
-f.read() # returns the file as one long string (read 'all')
+- Reads EACH LINE and returns a list of all lines.
+```
+listOfLines = f.readlines()     # Returns list of lines
+```
+
+- Reads ALL LINES and **returns a string of all words**
+```
+stringOfEntireText = f.read()          # Retuns file as one long string
+```
 
 f = open('myLog.txt', 'r')
 for line in f:
 	f.readlines()   [or] f.read()   [or] print line
+
+- close a file object:
+```
+fileOjbect.close()
+```
+
 --------------------------------
 
---------Search and Iterate:
-for item in list:
-     print item
-
-val in list   # returns boolean (no paran needed)
-
-if item in list:
-	print item
-
-'string' in stringS  #returns boolean (ex. 'j' in mystring)
-		- is 'j' in mystring
------------------------------
-
-
-#!/usr/bin/env python
------------To Make Python Script Executable from anywhere:
-	1. make script executable: chmod +x myscript.py;
-	2. add to scripts first line: octothorpe  -aka "'#'" + ! + path to python;
-		- whereis python + env + space + python;
-        - como esto:	"#!/usr/bin/env python";
 
 
