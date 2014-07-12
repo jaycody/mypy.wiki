@@ -217,12 +217,21 @@ for pair in sorted(d.items()):
 ```
 for key in sorted(d.keys()):  
 	print "key: ", key, "--> ", d[key]
+
+	# simpler print statment
+	print key, d[key]
+```
+
+- Iterate through key/value tuple pairs
+```
+for k, v in d.items():
+	print k, '>', v
 ```
  
-#####query to avoid 'KeyError' when queried key is absent
-- Regular query throws "KeyError: 'z'"
+#####query to avoid 'KeyError' in abscence of key
+- Regular query throws 'KeyError:' when key is missing
 ```
-value = d['z']
+value = d['z'] 				# Triggers KeyError
 
 Traceback (most recent call last):
 	File "<stdin>", line 1, in <module>
@@ -231,13 +240,13 @@ KeyError: 'c'
 
 - Conditional avoids KeyError by first checking for key's presence 
 ```
-if 'z' in d: 
+if 'z' in d: 				# Checks for key first
 	value = dict['z']
 ```
 
 - Dot-get syntax avoids KeyError AND Returns 'None' when key is missing
 ```
-value = d.get('z')  			  
+value = d.get('z')  		# Returns 'None'	  
 ```
 
 
