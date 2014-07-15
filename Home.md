@@ -3,26 +3,11 @@
 _________________________
 
 ####[[python gongfu]]  
-
 ####[[pyhelp]]
-- [strings](https://github.com/jayjaycody/mypy/wiki/pyhelp#strings)
-- [lists](https://github.com/jayjaycody/mypy/wiki/pyhelp#lists)
-- [dicts](https://github.com/jayjaycody/mypy/wiki/pyhelp#dicts)
-- [[tuples]]
-- [file objects](https://github.com/jayjaycody/mypy/wiki/pyhelp#file-objects)
-
+####[[docstring]]
 ####[[python testing]]  
-* [Test Frameworks]  
-  * [nose]  
-  * [lettuce]  
-  * [robot framework]
-    * [RIDE]
-
 ####[[style guide]]
-
 ####[[misc]]
-* [Development Plan]
-
 ####[[references]]
 
 
