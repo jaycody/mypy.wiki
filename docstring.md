@@ -1,6 +1,9 @@
 >document functions, classes, modules with purpose, directions, and doctests
 _________________________
 
+####[PEP 257 -- Docstring Conventions](http://legacy.python.org/dev/peps/pep-0257/)
+__________
+
 ###Def:
 ```
 A docstring is a string literal that occurs as the first statement in a module, function, class, or method definition. Such a docstring becomes the __doc__ special attribute of that object.  
