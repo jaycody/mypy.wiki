@@ -11,7 +11,7 @@ A docstring is a string literal that occurs as the first statement in a module, 
 - functions:
 ```python
 def accessDocstring(function):
-  """Print docstring when called by help(function) OR via __doc__ attribute print function.__doc__"""
+  """Print docstring when called by help(function) OR via __doc__ attribute"""
 ```
 
 - classes
