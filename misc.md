@@ -10,7 +10,7 @@
 ___________________
 
 ####Incremental Development with
-```
+```python
 sys.exit(0)
 ```
 - don't do it!  Don't write the entire script all at once!
@@ -35,7 +35,7 @@ _____________________________
 - if imported, then the test script remains dormant  
 
 >
-```
+```python
 if __name__ == '__main__':
 	"""test whether code is running as script or as import.
 	Remains silent if being imported.  Instanciates the following code if running as script
@@ -51,13 +51,13 @@ ______________________
 ####Accessing the Doc String with **help()** AND **.__doc__**
 1. the help utility ==> **help()**
 
-```
+```python
 help(moduleFoo.functionFoo)
 ```
 
 2. the **.__doc__** attribute
 
-```
+```python
 import moduleFoo
 print moduleFoo.functionFoo.__doc__
 ```
@@ -67,7 +67,7 @@ print moduleFoo.functionFoo.__doc__
 - functions and attributes become available once the module is imported
 - **import the search path** to import all the functions and attributes in the python path.  Do so by importing the sys module
 
-```
+```python
 import sys
 sys.path
 ```
@@ -77,20 +77,20 @@ ______________________
 
 ####Using _typ_, _str_, _dir_, and other built in functions
 - **type**  => returns data type
-```
+```python
 type(1)
 <type 'int'>
 ```
 
 - **str**  => coerces data into a string
-```
+```python
 str(1)
 '1'
 ```
 
 - **dir** ==> returns a list of the attributes and methods of any object:  modules, functions, strings, lists, dictionaries
 - calling dir on a module returns all the attributes, including __doc__ and __name__
-```
+```python
 li = []
 dir(li)
 
@@ -101,7 +101,7 @@ import moduleFoo
 dir(moduleFoo)
 ```
 - **callable** ==> this function takes any object and returns true if the object is callable or false if not
-```
+```python
 import drawShape
 callable (drawShape.getShapeType)
 True
@@ -112,7 +112,7 @@ ________________________
 - all python's built in functions are stored in this module
   - str, dir, __name__, callable(), help(), etc
 - use in conjunction with the **info** function
-```
+```python
 import __builtin__
 dir(__builtin__)
 ```
@@ -124,19 +124,19 @@ ________________________
 - Get **attributes** from objects and modules
 - **getattr** is an incredibly useful built-in function that returns any attribute of any object or modules
 - get attribute method from an object instance
-```
+```python
 getattr(object, "attribute")
 # is functionally equivalent to:
 object.attribute
 ```
 - if the object is a module, then 'attribute' can be anything defined by the module (function, class, or global variable)
-```
+```python
 getattr(moduleFoo, "functionBar")
 getattr(moduleFoo, "globalVariableBar")
 getattr(moduleFoo, "classBar")
 ```
 - example
-```
+```python
 # in textReader.py exists globabl variable
 attrTestVariable = 109.0
 
@@ -157,7 +157,7 @@ _______________________
 ####Adding Command Line Arguments with argv
 - ex
 
-```
+```python
 # gets argv from command line  
 import sys  
 # helps loops through argvs  
