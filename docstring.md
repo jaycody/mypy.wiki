@@ -49,14 +49,8 @@ def geodesic(numSides=0.0, lenEdge=0.0):
   """
 ```
 
-__________________
 
-
-
-
-
-
-
+_______________________________
 ####Docstring Conventions:
 
 - "A universal convention supplies all of maintainability, clarity, consistency, and a foundation for good programming habits too..."
