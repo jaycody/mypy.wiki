@@ -3,6 +3,7 @@
 * [[python gongfu]]  
 * [[pyhelp]]
   - [strings](https://github.com/jayjaycody/mypy/wiki/pyhelp#strings)
+    - [string methods summary]()
   - [lists](https://github.com/jayjaycody/mypy/wiki/pyhelp#lists)
   - [dicts](https://github.com/jayjaycody/mypy/wiki/pyhelp#dicts)
   - [[tuples]]
