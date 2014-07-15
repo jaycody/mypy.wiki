@@ -89,6 +89,11 @@ str(1)
 ```
 
 - **dir** ==> returns a list of the attributes and methods of any object:  modules, functions, strings, lists, dictionaries
+- calling did() without an argument returns the list of names in the current local scope.
+```python
+dir()
+```
+
 - calling dir on a module returns all the attributes, including __doc__ and __name__
 ```python
 li = []
