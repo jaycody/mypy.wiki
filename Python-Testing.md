@@ -2,8 +2,8 @@
 ______________________
 
 ###doctest
+- the doctest module searches for pieces of text that look like interactive Python sessions, and then executes those sessions to verify that they work exactly as shows.... - from, [python.org](http://python.org)
 - tests in the form of examples within a [[docstring]].
-- execute and verify using doctest module
 ```python
 def doctestExample(intA=5, intB=10):
   """Add two integers and return the results
