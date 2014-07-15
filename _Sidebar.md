@@ -20,9 +20,11 @@
   * [dev plan]
   * [incremental dev]
   * [-tt flag]
-  * [__name__ == '__main__']
-  * [__builtin__]
+  * [name == 'main']
+  * [builtin function]
   * [get attribute getattr()]
+  * [argv]
+  * [definitions]
 * [[references]]
 
 
@@ -36,6 +38,8 @@
 [unittest]:https://github.com/jayjaycody/mypy/wiki/Python-Testing#unittest
 [incremental dev]:https://github.com/jayjaycody/mypy/wiki/misc#incremental-development-with
 [-tt flag]:https://github.com/jayjaycody/mypy/wiki/misc#the--tt-flag
-[__name__ == '__main__']:https://github.com/jayjaycody/mypy/wiki/misc#run-as-script-or-module--a-self-check
-[__builtin__]:https://github.com/jayjaycody/mypy/wiki/misc#the-builtin-function
+[name == 'main']:https://github.com/jayjaycody/mypy/wiki/misc#run-as-script-or-module--a-self-check
+[builtin function]:https://github.com/jayjaycody/mypy/wiki/misc#the-builtin-function
 [get attribute getattr()]:https://github.com/jayjaycody/mypy/wiki/misc#get-object-attributes-with-getattrobject-attribute
+[argv]:https://github.com/jayjaycody/mypy/wiki/misc#adding-command-line-arguments-with-argv
+[definitions]:https://github.com/jayjaycody/mypy/wiki/misc#definitions
