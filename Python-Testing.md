@@ -25,6 +25,28 @@ def doctestExample(intA=5, intB=10):
 6. if it's a real failure, then fix the code, then go to step 2. 
 ```
 
+####doctest example
+```python
+"""
+Module demonstrating doctest structure and use.
+Each '>>>' line is run as if in a python shell and counts as a test.
+The line, if not '>>>' is the expected output of the previous line.
+If anything doesn't match, the test fails
+"""
+
+def doctestExampleMultiply(a, b):
+  """
+  >>> doctestExampleMultiply(5, 10)
+  50
+  >>> doctestExampleMultiply('Yo', 4)
+  'YoYoYoYo'
+  """
+  return a * b
+```
+
+
+
+
 ####run doctests with NOSE
 __________________
 
