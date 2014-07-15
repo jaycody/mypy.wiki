@@ -10,7 +10,7 @@
 * [[docstring]]
 * [[python testing]]
   * [doctest]
-  * [unitest]
+  * [unittest]
   * [nose]
   * [lettuce]
   * [robot framework]
