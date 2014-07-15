@@ -49,6 +49,9 @@ def geodesic(numSides=0.0, lenEdge=0.0):
   """
 ```
 
+###doctests
+- embedding tests within docstrings
+- see [doctest](https://github.com/jayjaycody/mypy/wiki/Python-Testing#doctest)
 
 _______________________________
 ####Docstring Conventions:
