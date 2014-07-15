@@ -14,6 +14,17 @@ def doctestExample(intA=5, intB=10):
 ```
 - Some schools of thought encourage writing tests for code before writing the code itself; the doctest module is well suited for this approach, because it allows you to write "examples" that define how you expect your program to behave.   - from, [Python tips/Docstrings](http://tovid.wikia.com/wiki/Python_tips/Docstrings)
 
+####doctests in Test Driven Development (TDD):
+- conceptual model of python doctest (from [pythontesting.net](http://pythontesting.net/framework/doctest/doctest-introduction/))
+```text
+1. write some doctests
+2. run the doctests to see if they fail
+3. write some code that should make it pass
+4. it if still fails, examine the failure
+5. if it's a false failure, and the doctest is too picky, then modify the doctest, possibly with doctest flags, then return to step 2.
+6. if it's a real failure, then fix the code, then go to step 2. 
+```
+
 ####run doctests with NOSE
 __________________
 
