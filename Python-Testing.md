@@ -25,7 +25,8 @@ def doctestExample(intA=5, intB=10):
 6. if it's a real failure, then fix the code, then go to step 2. 
 ```
 
-####doctest example
+####doctest example:
+- from [pythontesting.net](http://pythontesting.net/framework/doctest/doctest-introduction/)
 ```python
 """
 Module demonstrating doctest structure and use.
@@ -44,6 +45,33 @@ def doctestExampleMultiply(a, b):
   return a * b
 ```
 
+####running doctest
+- from command line
+```python
+$ python -m doctest <file>
+```
+- or with VERBOSE flag
+```python
+$ python -m doctest -v <file>
+```
+
+####doctests as a text file
+- separate the tests from the code by writing doctests in a text file
+- treat as if interacting with python shell
+- example of doctest as a text file
+```text
+This is a doctest based regression suite for drawShapes.py
+Each '>>>' line is run as if in a python shell
+The next line if not '>>>' is the expected results
+
+>>> from drawShapes import drawPolygon
+>>> drawPolygon(5, 9)
+
+----->Drawing a polygon of 5 sides
+Type: Pentagon
+Side length = 50
+
+```
 
 
 
