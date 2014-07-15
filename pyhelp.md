@@ -110,17 +110,23 @@ s[:-3] # newS = 'He' ==> up to but not including last 3
 
 s[-3:] # newS = 'llo' ==> starting with 3rd char from the end and extending to the end
 ```
-- 'a neat truism of slices for any index'
+
+#####'a neat truism of slices for any index'
 ```
 # for any index n (even negative index numbers of index out-of-bounds)
 s[:n] + s[n:] == s
 
-# 
+# s[:n] and s[n:] always partition the string into two string parts, 
+#   conserving all characters
 ```
 
 ####merge sliced strings with concatination
 ```
 newString = string[5:9] + otherString[0:2]
+
+# and
+
+originalString = string[:n] + string [n:]
 ```
 
 ####reverse a string
