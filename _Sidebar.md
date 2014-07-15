@@ -9,11 +9,12 @@
   - [file objects](https://github.com/jayjaycody/mypy/wiki/pyhelp#file-objects)
 * [[docstring]]
 * [[python testing]]
-  * [Test Frameworks]
-    * [nose]
-    * [lettuce]
-    * [robot framework]
-      * [RIDE]
+  * [doctest]
+  * [unitest]
+  * [nose]
+  * [lettuce]
+  * [robot framework]
+    * [RIDE]
 * [[style guide]]
 * [[misc]]
   * [Development Plan]
@@ -26,3 +27,5 @@
 [Test Frameworks]:https://github.com/jayjaycody/mypy/wiki/Python-Testing#test-frameworks
 [Development Plan]:https://github.com/jayjaycody/mypy/wiki/misc#development-plan-generic
 [nose]:https://github.com/jayjaycody/mypy/wiki/Python-Testing#nose
+[doctest]:https://github.com/jayjaycody/mypy/wiki/Python-Testing#doctest
+[unittest]:https://github.com/jayjaycody/mypy/wiki/Python-Testing#unittest
