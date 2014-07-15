@@ -72,7 +72,7 @@ Type: Pentagon
 Side length = 50
 
 ```
-#####running the doctest in a separate file:
+####running the doctest in a separate file:
 ```cli
 $ python -m doctest doctest-drawShapes.txt
 ```
