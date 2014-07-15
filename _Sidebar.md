@@ -19,6 +19,10 @@
 * [[misc]]
   * [dev plan]
   * [incremental dev]
+  * [-tt flag]
+  * [__name__ == '__main__']
+  * [__builtin__]
+  * [get attribute getattr()]
 * [[references]]
 
 
@@ -31,3 +35,7 @@
 [doctest]:https://github.com/jayjaycody/mypy/wiki/Python-Testing#doctest
 [unittest]:https://github.com/jayjaycody/mypy/wiki/Python-Testing#unittest
 [incremental dev]:https://github.com/jayjaycody/mypy/wiki/misc#incremental-development-with
+[-tt flag]:https://github.com/jayjaycody/mypy/wiki/misc#the--tt-flag
+[__name__ == '__main__']:https://github.com/jayjaycody/mypy/wiki/misc#run-as-script-or-module--a-self-check
+[__builtin__]:https://github.com/jayjaycody/mypy/wiki/misc#the-builtin-function
+[get attribute getattr()]:https://github.com/jayjaycody/mypy/wiki/misc#get-object-attributes-with-getattrobject-attribute
