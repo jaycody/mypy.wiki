@@ -9,7 +9,7 @@ A docstring is a string literal that occurs as the first statement in a module, 
 
 ###Use:
 - functions:
-```
+```python
 def accessDocstring(function):
   """Print docstring when called by help(function) OR via __doc__ attribute print function.__doc__"""
 ```
@@ -19,7 +19,7 @@ def accessDocstring(function):
 - modules
   - the docstring for a module should be a mini manual for using the module
   - see [PEP 257: Docstring Conventions](http://legacy.python.org/dev/peps/pep-0257/)
-```
+```python
 #! /usr/bin/env python
 # mypyehlp.py
 
@@ -39,7 +39,7 @@ print functionName.__doc__
 ```
 
 ###Multi-Line docstring conventions:
-```
+```python
 def geodesic(numSides=0.0, lenEdge=0.0):
   """Create a geodesic dome
 
