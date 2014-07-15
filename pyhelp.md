@@ -14,30 +14,30 @@ ________________________________
 
 ###Make Python Script Executable from anywhere:
 1. make script executable: 
-```
+```cmi
 chmod +x myscript.py
 ```
 
 2. add **OCTOTHORPE** to script's first line
     - '#'' + ! + path to python
     - whereis python + env + space + python;
-```
+```python
 #! /usr/bin/env python"
 ```
 
 ###strings:
-```
+```python
 s = ""
 ```
 
 ####string funcitons:  (strip, split, replace, upper, lower)
 - Strips whitespace from begining and end.  **Returns new string**
-```
+```python
 newString = s.strip() 
 ```
 
 - Splits string at argument.  **Returns a new list.**
-```
+```python
 listOfStringElements = s.split()              # Splits on empty space
 
 # OR 
@@ -46,12 +46,12 @@ listOfStringElements = s.split("splitter")    # Splits on argument (eg ",")
 ```
 
 - Swaps parts of strings.  **Returns new string**
-```
+```python
 s.replace('old string' , 'with new string')   
 ```
 
 - Changes casing and **returns new string.**  Does NOT alter actual string (unlike list.reverse())
-```
+```python
 newString = s.lower()
 
 # OR
@@ -61,12 +61,12 @@ newString = s.upper()
 
 ####search within a string
 - **returns index** locating the first letter of sub string 
-```
+```python
 index = s.find('foo')  						# returns -1 if not found
 ```
 
 - Conditionals - **Returns boolean**
-```
+```python
 if "foo" in s:
 	# do this
 ```
@@ -75,12 +75,12 @@ if "foo" in s:
 >a handy way to refer to sub-parts of sequences -- typically strings and lists.
 
 - between index range
-```
+```python
 newString = s[startIndex:endIndex]   # up to but NOT including final index
 ```
 
 - slice between indexFoo and the end
-```	
+```python	
 newString= s[index:len(s)]
 
 # or easier to use '-1' as the final index #
@@ -89,17 +89,17 @@ newString = s[0:-1]
 ```
 
 - slice between beginning and end
-```
+```python
 newString = s[:]  			# all
 ```
 
 - slice from specific index to the end
-```
+```python
 newString = s[index:] 		# from index 5 on
 ```
 
 - slice from the end
-```
+```python
 # example string is 'Hello'
 
 s[-1]  # newS = 'o' ==> last char
@@ -112,12 +112,12 @@ s[-3:] # newS = 'llo' ==> starting with 3rd char from the end and extending to t
 ```
 
 - reverse a string
-```
+```python
 reversedString = s[::-1]  
 ```
 
 - 'a neat truism of slices for any index'
-```
+```python
 # for any index n (even negative index numbers of index out-of-bounds)
 s[:n] + s[n:] == s
 
@@ -126,7 +126,7 @@ s[:n] + s[n:] == s
 ```
 
 - merge sliced strings with concatination
-```
+```python
 newString = string[5:9] + otherString[0:2]
 
 # and
@@ -149,7 +149,7 @@ originalString = string[:n] + string [n:]
 ####Unicode
 - regular python strings are **NOT** unicode, they are just plain bytes.  
 - to create a unicode string, use the prefix 'u' on the string literal
-```
+```python
 uniCodeString = u'A unicode \nu0183 string \xf1'
 ```
 - unicode strings are different types of objects from regular 'str' objects, but the unicode string is compatible (they share the same cuperclass 'basestring'), and the various libraries work correctly if passed a unicode string  (from google's python class)
@@ -160,13 +160,13 @@ uniCodeString = u'A unicode \nu0183 string \xf1'
 plainBytesString = unicodeString.encode('utf-8')
 ```
 - to convert plain bytes to a unicode string, use the unicode(s, encoding) function
-```
+```python
 # using the plain bytes string from previous example, convert to a unicode string
 
 unicodeString = unicode(plainBytesString, 'utf-8')
 ```
 - summary of unicode conversions:
-```
+```python
 ustring = u"this is now unicode"                   # unstring = u"string becomes unicode"
 plainBytes = ustring.encode('utf-8')               # ustring.encode(encoding)
 backToUstring = unicode(plainBytes, 'utf-8')       # unicode(s, encoding)
@@ -177,12 +177,12 @@ backToUstring = unicode(plainBytes, 'utf-8')       # unicode(s, encoding)
 
 
 ###lists:
-```
+```python
 list = []
 ```
 
 #####query a list:
-```
+```python
 getElement = list[index]           # returns element from specified index
 
 getElement = list.pop(index)       # returns element AND removes element
@@ -194,7 +194,7 @@ getSliceOfList = list[0:10]        # returns list sliced from range
 ```
 
 #####replace elements in list:
-```
+```python
 list[index] = element    # replaces single element at specified location in list  
 
 list[0:5] = element      # replaces all elements in index range with values from iterated element.
@@ -202,7 +202,7 @@ list[0:5] = element      # replaces all elements in index range with values from
 ```
 
 #####add elements to list (insert, extend, append):
-```
+```python
 list.insert(index, element) # Inserts element.  Changes the list by adding item to specific spot
  							# Does not replace element.  Does not return list
 
@@ -213,7 +213,7 @@ list.append(element)        # Adds element to end of list.  Does not return a li
 ```
 
 #####remove elements from list:
-```
+```python
 del list[index]             # Deletes element at specific index
 
 del list[-2:]				# Delete last two elements.  works b/c lists are mutable, unlike strings
@@ -224,18 +224,18 @@ element = list.pop(index)   # FINDS, REMOVES, and RETURNS item at index foo  ret
 ```
 
 #####reverse list:
-```
+```python
 list.reverse()              # Permanently reverses list.  Does NOT return new list.
 ```
 
 
 #####join ==> glues together the elements of a list into a single string
-```
+```python
 stringedElements = " ".join(list)      # returns a string made by joining the string elements together with whatever's in quotes
 ```
 
 #####split ==> splits a single string into elements of a list, returns a list of the individual parts
-```
+```python
 listOfElements = stringFoo.split(":")  # splits a string and returns a list of individual items from that string
 
 listOfWords = stringBar.split()        # empty set splits at blank spaces returns list
@@ -243,19 +243,19 @@ listOfWords = stringBar.split()        # empty set splits at blank spaces return
 
 #####sort list
 - sort alphanumerically  (ascending or reversed)
-```
+```python
 sortedList = sorted(listToSort)                         # returns new list
 
 reveresSortedList = sorted(listToSort, reverse = True)  # returns new list
 ```
 
 - sort by python function (eg len())
-```
+```python
 sortedList = sorted(listToSort, key=len)                # returns new list sorted according to python functions
 ```
 
 - custom sort list:
-```
+```python
 # 1) Define a function that specifies a custom sort order starting with specified key
 
 def myFunction(x):
@@ -268,13 +268,13 @@ customSortedList = sorted(listToSort, key = myFunction(10))
 ```
 
 #####iteratate through list:
-```
+```python
 for element in list:
 	# do this to each
 ```
 
 #####search through list:
-```
+```python
 if element in list: 
 	# then do this
 ```
@@ -282,14 +282,14 @@ if element in list:
 ----------------------------------------
 
 ###dicts:
-```
+```python
 d = {}
 # or
 d = dict(key1=1, key2=2)
 ```
 
 #####list keys, values or key/value pairs:
-```
+```python
 listKeys = d.keys()        # returns list of keys
 
 listValues = d.values()    # returns list of values
@@ -298,36 +298,36 @@ listPairs = d.items()      # returns list of key/value tuples
 ```
 
 #####assign value to key:
-```
+```python
 d['key'] = value           # Creates new key or overwrites existing key
 ```
 
 #####query key's value:
-```
+```python
 value = d['key']           # retuns value for specified key
 ```
 
 #####iterate through dict:
 - Iterates through keys  
-```
+```python
 for key in d.keys():  
 	print key
 ```
 
 - Iterates through **sorted** keys
-```
+```python
 for key in sorted(d.keys()): 
 	print "key = ", key
 ```
 
 - Iterates through sorted key/value tuples.
-```
+```python
 for pair in sorted(d.items()): 
 	print "key = %s  :: value = %s" % (pair) 	# where type(pair) = a tuple
 ```
 
 - Iterates through **sorted** keys.  Prints key/value pairs from tuple
-```
+```python
 for key in sorted(d.keys()):  
 	print "key: ", key, "--> ", d[key]
 
@@ -336,14 +336,14 @@ for key in sorted(d.keys()):
 ```
 
 - Iterate through key/value tuple pairs
-```
+```python
 for k, v in d.items():
 	print k, '>', v
 ```
  
 #####query to avoid 'KeyError' in abscence of key
 - Regular query throws 'KeyError:' when key is missing
-```
+```python
 value = d['z'] 				# Triggers KeyError
 
 Traceback (most recent call last):
@@ -352,48 +352,48 @@ KeyError: 'c'
 ```
 
 - Conditional avoids KeyError by first checking for key's presence 
-```
+```python
 if 'z' in d: 				# Checks for key first
 	value = dict['z']
 ```
 
 - Dot-get syntax avoids KeyError AND Returns 'None' when key is missing
-```
+```python
 value = d.get('z')  		# Returns 'None'	  
 ```
 
 #####Deleting keys
-```
+```python
 del d['key1']
 ```
 
 ________________________________
 
 ###file objects:
-```
+```python
 fileObject = open("filename.txt", 'r' | 'w' ) 
 ```
 
 #####Print Each Line, List all Lines, or String All words
 - open file and print each line
-```
+```python
 f = open('filename.txt', 'r')
 for line in f:  
 	print line    # Prints each line in the file
 ```
 
 - Reads EACH LINE and returns a list of all lines.
-```
+```python
 listOfLines = f.readlines()     # Returns list of lines
 ```
 
 - Reads ALL LINES and **returns a string of all words**
-```
+```python
 stringOfEntireText = f.read()          # Retuns file as one long string
 ```
 
 - close a file object:
-```
+```python
 fileOjbect.close()
 ```
 
