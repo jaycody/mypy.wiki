@@ -29,12 +29,12 @@ __________________
 
 ###Access the docstring
 - help() function
-```
+```python
 help(functionName)
 ```
 
 - __doc__ attribute
-```
+```python
 print functionName.__doc__
 ```
 
