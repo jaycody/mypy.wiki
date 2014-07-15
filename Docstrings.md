@@ -5,7 +5,7 @@ _________________________
 ```
 A docstring is a string literal that occurs as the first statement in a module, function, class, or method definition. Such a docstring becomes the __doc__ special attribute of that object.  
 - PEP 257
-'''
+```
 
 ###Use:
 - functions:
