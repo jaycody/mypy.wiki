@@ -1,22 +1,37 @@
-##Python Testing
-methods and frameworks
+>methods and frameworks
 ______________________
 
-###Test Frameworks
-####doctest
-####[unittest]
+###doctest
+- tests in the form of examples within a [[docstring]].
+- execute and verify using doctest module
+```python
+def doctestExample(intA=5, intB=10):
+  """Add two integers and return the results
+  >>>ans = intA + intB
+  >>>ans
+  15
+  """
+```
+- Some schools of thought encourage writing tests for code before writing the code itself; the doctest module is well suited for this approach, because it allows you to write "examples" that define how you expect your program to behave.   - from, [Python tips/Docstrings](http://tovid.wikia.com/wiki/Python_tips/Docstrings)
+
+####run doctests with NOSE
+__________________
+
+
+###[unittest]
 - Unit Testing Framework
     - test fixture - represents prep needed to perform one or more tests
     - test case - smallest unit of testing
     - test suite - implmented with TestSuite class
     - test runner - executes the test and provides the feedback
     - to list all command line options:
-```
+```python
 python -m unittest -h
 ```
-####nose
 
-####lettuce
+###nose
+
+###lettuce
 - python's version of Ruby's Cucumber
 - Behavior Driven Development (BDD) done as Test Driven Development (TDD) in **Gherkin**
 - uses *Gherkin* - "business readable, domain specific language"
@@ -26,7 +41,7 @@ When I compute the bar of foo
 Then I see the expected number bus
 ```
 
-####[robot framework]
+###[robot framework]
 - [RIDE] - the test data editor for Robot Framework test data
 - acceptance testing framework
 - **keyword** driven
