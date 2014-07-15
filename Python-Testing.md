@@ -6,10 +6,9 @@ ______________________
 - tests in the form of examples within a [[docstring]].
 - further reading: [doctest -- Testing through Documentation](http://pymotw.com/2/doctest/)
 ```python
-def doctestExample(intA=5, intB=10):
+def doctestExample(intA, intB):
   """Add two integers and return the results
-  >>>ans = intA + intB
-  >>>ans
+  >>>doctestExample(5, 10)
   15
   """
 ```
