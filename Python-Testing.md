@@ -81,10 +81,16 @@ $ python -m doctest doctest-drawShapes.txt
 $ pyton -m doctest doctest-drawShapes.txt
 ```
 
-#####further readeing:  [doctest -- Testing through Documentation](http://pymotw.com/2/doctest/)
 
 
-####run doctests with NOSE
+####run doctests with NOSE and py.test
+- **nose** and **py.test** is a 3rd party test runner with doctest support
+
+
+
+
+####further readeing:  [doctest -- Testing through Documentation](http://pymotw.com/2/doctest/)
+
 __________________
 
 
