@@ -30,7 +30,7 @@ chmod +x myscript.py
 s = ""
 ```
 
-#####string funcitons:  (strip, split, replace, upper, lower)
+####string funcitons:  (strip, split, replace, upper, lower)
 - Strips whitespace from begining and end.  **Returns new string**
 ```
 newString = s.strip() 
@@ -59,7 +59,7 @@ newString = s.lower()
 newString = s.upper()
 ```
 
-#####search within a string
+####search within a string
 - **returns index** locating the first letter of sub string 
 ```
 index = s.find('foo')  						# returns -1 if not found
@@ -71,7 +71,7 @@ if "foo" in s:
 	# do this
 ```
 
-#####slice syntax
+####slice syntax
 >a handy way to refer to sub-parts of sequences -- typically strings and lists.
 
 - between index range
@@ -79,7 +79,7 @@ if "foo" in s:
 newString = s[startIndex:endIndex]   # up to but NOT including final index
 ```
 
-- between indexFoo and the end
+#####slice between indexFoo and the end
 ```	
 newString= s[index:len(s)]
 
@@ -88,22 +88,42 @@ newString= s[index:len(s)]
 newString = s[0:-1]
 ```
 
-- between beginning and end
+#####slice between beginning and end
 ```
 newString = s[:]  			# all
 ```
 
-- from specific index to the end
+#####slice from specific index to the end
 ```
 newString = s[index:] 		# from index 5 on
 ```
 
-#####merge sliced strings with concatination
+#####slice from the end
+```
+# example string is 'Hello'
+
+s[-1]  # newS = 'o' ==> last char
+
+s[-4]  # newS = 'e' ==> fourth char from the end
+
+s[:-3] # newS = 'He' ==> up to but not including last 3
+
+s[-3:] # newS = 'llo' ==> starting with 3rd char from the end and extending to the end
+```
+- 'a neat truism of slices for any index'
+```
+# for any index n (even negative index numbers of index out-of-bounds)
+s[:n] + s[n:] == s
+
+# 
+```
+
+####merge sliced strings with concatination
 ```
 newString = string[5:9] + otherString[0:2]
 ```
 
-#####reverse a string
+####reverse a string
 ```
 reversedString = s[::-1]  
 ```
