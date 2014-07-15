@@ -79,7 +79,7 @@ if "foo" in s:
 newString = s[startIndex:endIndex]   # up to but NOT including final index
 ```
 
-#####slice between indexFoo and the end
+- slice between indexFoo and the end
 ```	
 newString= s[index:len(s)]
 
@@ -88,17 +88,17 @@ newString= s[index:len(s)]
 newString = s[0:-1]
 ```
 
-#####slice between beginning and end
+- slice between beginning and end
 ```
 newString = s[:]  			# all
 ```
 
-#####slice from specific index to the end
+- slice from specific index to the end
 ```
 newString = s[index:] 		# from index 5 on
 ```
 
-#####slice from the end
+- slice from the end
 ```
 # example string is 'Hello'
 
@@ -111,7 +111,12 @@ s[:-3] # newS = 'He' ==> up to but not including last 3
 s[-3:] # newS = 'llo' ==> starting with 3rd char from the end and extending to the end
 ```
 
-#####'a neat truism of slices for any index'
+- reverse a string
+```
+reversedString = s[::-1]  
+```
+
+- 'a neat truism of slices for any index'
 ```
 # for any index n (even negative index numbers of index out-of-bounds)
 s[:n] + s[n:] == s
@@ -120,18 +125,13 @@ s[:n] + s[n:] == s
 #   conserving all characters
 ```
 
-####merge sliced strings with concatination
+- merge sliced strings with concatination
 ```
 newString = string[5:9] + otherString[0:2]
 
 # and
 
 originalString = string[:n] + string [n:]
-```
-
-####reverse a string
-```
-reversedString = s[::-1]  
 ```
 
 ####String Methods Summarized:
@@ -144,6 +144,33 @@ reversedString = s[::-1]
 - s.split('delim') -- returns a list of substrings separated by the given delimiter. The delimiter is not a regular expression, it's just text. 'aaa,bbb,ccc'.split(',') -> ['aaa', 'bbb', 'ccc']. As a convenient special case 
 - s.split() (with no arguments) splits on all whitespace chars.
 - s.join(list) -- opposite of split(), joins the elements in the given list together using the string as the delimiter. e.g. '---'.join(['aaa', 'bbb', 'ccc']) -> aaa---bbb---ccc
+
+
+####Unicode
+- regular python strings are **NOT** unicode, they are just plain bytes.  
+- to create a unicode string, use the prefix 'u' on the string literal
+```
+uniCodeString = u'A unicode \nu0183 string \xf1'
+```
+- unicode strings are different types of objects from regular 'str' objects, but the unicode string is compatible (they share the same cuperclass 'basestring'), and the various libraries work correctly if passed a unicode string  (from google's python class)
+- convert a unicode string to plain bytes with an enconding such as 'utf-8', call the unicodeString.encode('utf-8') method on the unicode string.
+```python
+# using unicode String from previous example, convert to unicode string to plain bytes
+
+plainBytesString = unicodeString.encode('utf-8')
+```
+- to convert plain bytes to a unicode string, use the unicode(s, encoding) function
+```
+# using the plain bytes string from previous example, convert to a unicode string
+
+unicodeString = unicode(plainBytesString, 'utf-8')
+```
+- summary of unicode conversions:
+```
+ustring = u"this is now unicode"                   # unstring = u"string becomes unicode"
+plainBytes = ustring.encode('utf-8')               # ustring.encode(encoding)
+backToUstring = unicode(plainBytes, 'utf-8')       # unicode(s, encoding)
+```
 
 
 ------------------------------------
