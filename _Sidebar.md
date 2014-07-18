@@ -13,6 +13,7 @@
   * [doctest]
   * [unittest]
   * [nose]
+  * [pytest]
   * [lettuce]
   * [robot framework]
     * [RIDE]
@@ -44,3 +45,4 @@
 [get attribute getattr()]:https://github.com/jayjaycody/mypy/wiki/misc#get-object-attributes-with-getattrobject-attribute
 [argv]:https://github.com/jayjaycody/mypy/wiki/misc#adding-command-line-arguments-with-argv
 [definitions]:https://github.com/jayjaycody/mypy/wiki/misc#definitions
+[pytest]:https://github.com/jayjaycody/mypy/wiki/Python-Testing#pytest
