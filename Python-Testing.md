@@ -1,6 +1,14 @@
 >methods and frameworks
 ______________________
 
+- [doctest](https://github.com/jayjaycody/mypy/wiki/Python-Testing#doctest)
+- [unittest](https://github.com/jayjaycody/mypy/wiki/Python-Testing#unittest)
+- [nose](https://github.com/jayjaycody/mypy/wiki/Python-Testing#nose)
+- [pytest](https://github.com/jayjaycody/mypy/wiki/Python-Testing#pytest)
+- [lettuce](https://github.com/jayjaycody/mypy/wiki/Python-Testing#lettuce)
+- [robot](https://github.com/jayjaycody/mypy/wiki/Python-Testing#robot-framework)
+_______________
+
 ###doctest
 - the doctest module searches for pieces of text that look like interactive Python sessions, and then executes those sessions to verify that they work exactly as shows.... - from, [python.org](http://python.org)
 - tests in the form of examples within a [[docstring]].
