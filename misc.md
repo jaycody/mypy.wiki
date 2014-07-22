@@ -163,7 +163,7 @@ getattr(textReader, "attrTestVariable")
 _______________________
 
 ####Adding Command Line Arguments with argv
-- ex
+- ex1
 
 ```python
 # gets argv from command line  
@@ -196,6 +196,26 @@ print lengthArgsArray
 
 ```
 
+- ex2
+```python
+def main():
+  if len(sys.argv) != 3:
+    print 'usage: ./wordcount.py {--count | --topcount} file'
+    sys.exit(1)    # where exit code 1 = exit caused by error
+
+  option = sys.argv[1]
+  filename = sys.argv[2]
+  if option == '--count':
+    print_words(filename)
+  elif option == '--topcount':
+    print_top(filename)
+  else:
+    print 'unknown option: ' + option
+    sys.exit(1)   # where exit code 1 = exit caused by error
+
+if __name__ == '__main__':
+  main()
+```
 ______________________
 
 ###Definitions
