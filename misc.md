@@ -9,6 +9,34 @@
 
 ___________________
 
+####Check Variable Types
+- ask whether a variable is of a certain type before letting the show go on
+- use assert type()
+```python
+#########example CODE HERE#########
+Assert
+```
+- use isinstance()
+```python
+def my_print(text, begin, end):
+    "Print text in UPPER between 'begin' and 'end' in lower."
+    for obj in (text, begin, end):
+        assert isinstance(obj, str), 'Argument of wrong type!'
+    print begin.lower() + begin.upper() + end.lower()
+```
+- use try accept raise
+```python
+def my_print(text, begin, end):
+    "Print 'text' in UPPER between 'begin' and 'end' in lower"
+    try:
+      print begin.lower() + text.upper() + end.lower()
+    except (AttributeError, TypeError):
+      raise AssertionError('Input variables should be strings')
+```
+
+
+___________________
+
 ####sys.exit for Incremental Dev
 ```python
 sys.exit(0)  # Exit code 0 = clean exit without errors or problems
