@@ -20,7 +20,7 @@
 * [[style guide]]
 * [[misc]]
   * [dev plan]
-  * [incremental dev]
+  * [sys.exit for incremental dev]
   * [-tt flag]
   * [name == 'main']
   * [builtin function]
@@ -38,7 +38,7 @@
 [nose]:https://github.com/jayjaycody/mypy/wiki/Python-Testing#nose
 [doctest]:https://github.com/jayjaycody/mypy/wiki/Python-Testing#doctest
 [unittest]:https://github.com/jayjaycody/mypy/wiki/Python-Testing#unittest
-[incremental dev]:https://github.com/jayjaycody/mypy/wiki/misc#incremental-development-with
+[sys.exit for incremental dev]:https://github.com/jayjaycody/mypy/wiki/misc#sysexit-for-incremental-dev
 [-tt flag]:https://github.com/jayjaycody/mypy/wiki/misc#the--tt-flag
 [name == 'main']:https://github.com/jayjaycody/mypy/wiki/misc#run-as-script-or-module--a-self-check
 [builtin function]:https://github.com/jayjaycody/mypy/wiki/misc#the-builtin-function
