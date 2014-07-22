@@ -12,6 +12,7 @@ _______________
 
 ###Assert Type
 - ask whether a variable is of a certain type before letting the show go on  
+
 #####use:  assert type()
 ```python
 #########example CODE HERE#########
