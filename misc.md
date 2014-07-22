@@ -9,9 +9,12 @@
 
 ___________________
 
-####Incremental Development with
+####sys.exit for Incremental Dev
 ```python
-sys.exit(0)
+sys.exit(0)  # Exit code 0 = clean exit without errors or problems
+```
+```python
+sys.exit(1)  # Exit code 1 = means program exits due to some issue/error/problem
 ```
 - don't do it!  Don't write the entire script all at once!
 - instead, develop incrementally:
