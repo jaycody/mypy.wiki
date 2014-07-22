@@ -10,6 +10,32 @@ ______________________
 
 _______________
 
+###Assert Type
+- ask whether a variable is of a certain type before letting the show go on
+#####assert type()
+```python
+#########example CODE HERE#########
+Assert
+```
+#####assert isinstance()
+```python
+def my_print(text, begin, end):
+    "Print text in UPPER between 'begin' and 'end' in lower."
+    for obj in (text, begin, end):
+        assert isinstance(obj, str), 'Argument of wrong type!'
+    print begin.lower() + begin.upper() + end.lower()
+```
+#####try accept raise
+```python
+def my_print(text, begin, end):
+    "Print 'text' in UPPER between 'begin' and 'end' in lower"
+    try:
+      print begin.lower() + text.upper() + end.lower()
+    except (AttributeError, TypeError):
+      raise AssertionError('Input variables should be strings')
+```
+________________________
+
 ###doctest
 - the doctest module searches for pieces of text that look like interactive Python sessions, and then executes those sessions to verify that they work exactly as shows.... - from, [python.org](http://python.org)
 - tests in the form of examples within a [[docstring]].
