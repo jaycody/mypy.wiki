@@ -19,12 +19,14 @@ _______________
 Assert
 ```
 #####use:  assert isinstance()
+- example from [Stack Overflow](http://stackoverflow.com/questions/2589522/proper-way-to-assert-type-of-variable-in-python)
 ```python
 def my_print(text, begin, end):
     "Print text in UPPER between 'begin' and 'end' in lower."
     for obj in (text, begin, end):
         assert isinstance(obj, str), 'Argument of wrong type!'
     print begin.lower() + begin.upper() + end.lower()
+# This also lets the function work just fine on Unicode strings
 ```
 #####use:  try accept raise
 ```python
