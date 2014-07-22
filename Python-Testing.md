@@ -11,13 +11,13 @@ ______________________
 _______________
 
 ###Assert Type
-- ask whether a variable is of a certain type before letting the show go on
-#####assert type()
+- ask whether a variable is of a certain type before letting the show go on  
+#####use:  assert type()
 ```python
 #########example CODE HERE#########
 Assert
 ```
-#####assert isinstance()
+#####use:  assert isinstance()
 ```python
 def my_print(text, begin, end):
     "Print text in UPPER between 'begin' and 'end' in lower."
@@ -25,7 +25,7 @@ def my_print(text, begin, end):
         assert isinstance(obj, str), 'Argument of wrong type!'
     print begin.lower() + begin.upper() + end.lower()
 ```
-#####try accept raise
+#####use:  try accept raise
 ```python
 def my_print(text, begin, end):
     "Print 'text' in UPPER between 'begin' and 'end' in lower"
