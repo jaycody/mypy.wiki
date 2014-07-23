@@ -340,7 +340,13 @@ for key in sorted(d.keys()):
 for k, v in d.items():
 	print k, '>', v
 ```
- 
+
+#####Sort dict by VALUE!!
+```python
+for key in sorted(d.keys(), key=d.get):
+  print key, '= ', d[key]
+```
+
 #####query to avoid 'KeyError' in abscence of key
 - Regular query throws 'KeyError:' when key is missing
 ```python
