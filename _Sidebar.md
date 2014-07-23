@@ -6,6 +6,7 @@
     - [method summary](https://github.com/jayjaycody/mypy/wiki/pyhelp#string-methods-summarized)
   - [lists](https://github.com/jayjaycody/mypy/wiki/pyhelp#lists)
   - [dicts](https://github.com/jayjaycody/mypy/wiki/pyhelp#dicts)
+    - [sort by value](https://github.com/jayjaycody/mypy/wiki/pyhelp#sort-dict-by-value)
   - [[tuples]]
   - [file objects](https://github.com/jayjaycody/mypy/wiki/pyhelp#file-objects)
 * [[docstring]]
