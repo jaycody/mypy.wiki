@@ -1,4 +1,5 @@
-##Misc
+>quick reference for misc Python info
+_____________________________
 
 ####Development Plan, Generic
 1. Start by writing a small program with no function definitions
