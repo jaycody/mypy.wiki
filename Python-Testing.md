@@ -26,7 +26,7 @@ _______________
 try:
   f = open('numbers.txt')
 except:
-  raise Exception ('Can't open this file')
+  raise Exception ("Can't open this file")
 ```
 
 #####Handling Specific Exceptions
@@ -86,15 +86,14 @@ finally:
 
 """
 try:
-  # try this
+
 except FooError, e:
-  # if it fails Foo, do this
+
 except BazError, e:
-  # if it fails Baz, do this
+
 else:
-  # if it doesn't fail, do this
+
 finally:
-  # always do this
 """
 ```
 
