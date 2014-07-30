@@ -1,6 +1,7 @@
 >methods and frameworks
 ______________________
 
+- [exceptions](https://github.com/jayjaycody/mypy/wiki/Python-Testing#exceptions)
 - [doctest](https://github.com/jayjaycody/mypy/wiki/Python-Testing#doctest)
 - [unittest](https://github.com/jayjaycody/mypy/wiki/Python-Testing#unittest)
 - [nose](https://github.com/jayjaycody/mypy/wiki/Python-Testing#nose)
