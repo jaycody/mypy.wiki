@@ -11,6 +11,7 @@
   - [file objects](https://github.com/jayjaycody/mypy/wiki/pyhelp#file-objects)
 * [[docstring]]
 * [[python testing]]
+  * [exceptions]
   * [doctest]
   * [unittest]
   * [nose]
@@ -31,6 +32,7 @@
 * [[references]]
 
 
+[exceptions]:https://github.com/jayjaycody/mypy/wiki/Python-Testing#exceptions
 [RIDE]:https://github.com/robotframework/RIDE
 [robot framework]:https://github.com/robotframework/robotframework
 [lettuce]:https://github.com/jayjaycody/mypy/wiki/Python-Testing#lettuce
