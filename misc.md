@@ -162,9 +162,26 @@ def nonLinearRecursiveCall(x):
         drawCircle(x,y)
         return nonLinearRecusriveCall(y)
 ```
-        
-  
-                                                         
+- if recursive function g(x) makes a recursive call to a subproblem of size x/b, the complexity of the function will be be log base-b n.
+
+#####Complexity of Fibonacci
+- seems initially to be linear but each sub level is a branching factor of 2
+- every call to fib generates two more calls.
+- thus Big-O of fib is O(2^n)
+```text
+# Recursive Call to Fibonacci
+
+fib(n) = fib(n-1) + fib(n-2)
+
+fib(6) = 
+         fib(5) + fib(4)
+                        + fib(4) + fib(3) + fib(3) + fib(2)
+                                                           + fib(3) + fib(2) + fib(2) + fib(1) + fib(1) + fib(0)        
+```  
+- a bound tighter than O(2^n) exists for Fibonacci involving the Golden Ratio.  
+  - See: Fibonacci Complexity     
+
+                                              
 ___________
 
 ####Development Plan, Generic
