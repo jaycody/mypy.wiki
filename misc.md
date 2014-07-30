@@ -14,7 +14,7 @@ f(x) is O(n)
 reads as ==> 'f of x is big Oh of n'
 means ==> the number of steps to run f(x) is linear with respect to |x|, the size of the input x
 ```
-#####Constant Time O(1)
+#####O(1) -- Constant Time
 - not dependent on the size of the input
 ```python
 # O(1)  -- Constant Time
@@ -28,6 +28,39 @@ def constantTime(x):
     y = x + 1
     return y
 ```
+
+#####O(lg n)  --  Logarithmic Time
+- faster than linear time.
+- base-2 logarithm
+- fastest time bound for search
+```python
+# O(lg n)  -- Logarithmic Time
+def logTimeSearch(searchTerm, x):
+    '''Use Bisection Search to find searchTerm in x (where x is a sorted list)
+    Bisection search reduces the search space in x by half at every n step through x
+    O(lg n) means the total number of steps n gets reduced by 1/2 at every step,
+    thus making it faster than linear time O(n)
+    '''
+
+    if len(x) <= 0:
+        return False
+
+    midpointIndex = len(x)/2    
+    midpointTerm = x[midpointIndex]
+
+    if searchTerm == midpointTerm:
+        return True    
+    elif searchTerm > midpointTerm:
+        return logTimeSearch(searchTerm, x[midpointIndex:])    # new list from midway to end of previous list
+    elif searchTerm < midpointTerm:
+        return logTimeSearch(searchTerm, x[:midpointIndex])   # new list from start to midway of previous list
+    else:
+        return False
+ 
+       
+
+        
+
 ___________
 
 ####Development Plan, Generic
