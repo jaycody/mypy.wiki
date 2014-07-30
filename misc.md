@@ -30,9 +30,9 @@ def constantTime(x):
 ```
 
 #####O(lg n)  --  Logarithmic Time
+- fastest time bound for **search**
 - faster than linear time.
 - base-2 logarithm
-- fastest time bound for search
 ```python
 # O(lg n)  -- Logarithmic Time
 
@@ -70,6 +70,25 @@ def linearTime(x):
         print item
 ```
 
+#####O(n lg n)  --  Loglinear Time
+- fastest time bound for **sorting** a list of elements
+```python
+# O(n lg n)  --  Loglinear Time
+
+def logLinearSort(listX):
+    '''Sort and return listX.
+    Quicksort?  OR  Insertion Sort?  OR  Bubble Sort?
+    '''
+    
+    # Which sort method demonstrates LogLinear Time?
+
+    ## Implement LogLinear Search Method HERE
+    ##
+    ##
+```
+
+
+ 
 ___________
 
 ####Development Plan, Generic
