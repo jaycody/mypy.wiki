@@ -35,6 +35,7 @@ def constantTime(x):
 - fastest time bound for search
 ```python
 # O(lg n)  -- Logarithmic Time
+
 def logTimeSearch(searchTerm, x):
     '''Use Bisection Search to find searchTerm in x (where x is a sorted list)
     Bisection search reduces the search space in x by half at every n step through x
@@ -58,7 +59,16 @@ def logTimeSearch(searchTerm, x):
         return False
 ```
 
-        
+#####O(n)  --  Linear Time
+- steps to complete is directly proportional to size of input        
+```python
+# O(n)  --  Linear Time
+
+def linearTime(x):
+    '''Iterate once through all elements in x'''
+    for item in x:
+        print item
+```
 
 ___________
 
