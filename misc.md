@@ -56,8 +56,7 @@ def logTimeSearch(searchTerm, x):
         return logTimeSearch(searchTerm, x[:midpointIndex])   # new list from start to midway of previous list
     else:
         return False
- 
-       
+```
 
         
 
