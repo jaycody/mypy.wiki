@@ -15,6 +15,7 @@ reads as ==> 'f of x is big Oh of n'
 means ==> the number of steps to run f(x) is linear with respect to |x|, the size of the input x
 ```
 #####O(1) -- Constant Time
+- Constant time is Big-O of 1 --> O(1)
 - not dependent on the size of the input
 ```python
 # O(1)  -- Constant Time
@@ -34,6 +35,7 @@ def constantTime(x):
 ```
 
 #####O(lg n)  --  Logarithmic Time
+- Logarithmic Time is Big-O of log n --> O(lg n)
 - fastest time bound for **search**
 - faster than linear time.
 - base-2 logarithm
@@ -65,6 +67,7 @@ def logTimeSearch(searchTerm, x):
 ```
 
 #####O(n)  --  Linear Time
+- Linear Time is Big-O of n --> O(n)
 - steps to complete is directly proportional to size of input        
 ```python
 # O(n)  --  Linear Time
@@ -78,6 +81,7 @@ def linearTime(x):
 ```
 
 #####O(n lg n)  --  Loglinear Time
+- LogLinear Time is Big-O of n log n --> O(n lg n)
 - fastest time bound for **sorting** a list of elements
 ```python
 # O(n lg n)  --  Loglinear Time
@@ -96,8 +100,71 @@ def logLinearSort(listX):
 # LogLinear Time is Big-O of n log n --> O(n lg n)
 ```
 
+#####O(n^2)  --  Quadratic Time
+- Quadratic Time is Big-O of n squared --> O(n^2)
+- nested for loops of 2-Dimensions
+```python
+# O(n^2)  --  Quadratic Time
 
- 
+def quadraticTime(x, y):
+    '''Use nested for loops to demonstrate Quadratic Time'''
+    
+    for eachPixel in x:
+        for everyPixel in y:
+            color = get.pixel  # Hey, that's openFramwork's syntax!!
+
+# Quadratic Time is Big-O of n squared  -->  O(n^2)
+```
+
+#####O(2^n)  --  ###Name###????  Exponential Time?
+- perhaps the analogy of camera feedback would work where n = number of feedback loops
+- ah, so if nested 2-D loops = O(n^2), where exponent defines number of nested loops
+- so, n in Exponential Time describes the depth of nested loops, or nested loops of n-dimensions
+- this would explain the radical difference between 2 vs 3 mixer feedback loops.
+```text
+2 Mixer Feedback Loop = nested loop of 2 dimensions --> O(n^2)
+    - thus, for each step of outer loop-1, every step of next loop-2
+
+3 Mixer Feedback Loop = nested loop of 3 Dimensions --> O(n^3)
+    - for each step of outer loop-1:
+        - every step in inner loop-2,
+        - for each step in inner loop-2
+            -every step in inner loop-3
+```
+#####Video Mixer Feedback is an O(n^n) operation!
+- if the loop includes all other loops, then its Big-O notation is Big-O of n to the n-th
+- feedback loops via mixers include all other loops and can thus be described by Big-O Notation
+- For Mixer(x), the feedback complexity is O(n^n)
+- An analysis of video-feedback complexity as it scales to the size of the Video Mixer Array.
+- The following examples are O(n^n) in complexity: 
+  - n=1 Mixer is O(1^1) = O(1)  --  Constant Image
+  - n=2 Mixers is O(2^2)  -- Quadratic Image
+  - n=3 Mixers is O(3^3)  -->>>>
+
+#####Time Complexity of Recursion
+- time complexity of a factorial (!n = n*(n-1)) is dependent on the number of times it is called.
+- for factorial, there are no nested loops requiring more than one step, so recursively calling factorials is functionally equivalent to a standard for loop O(n), linear time.
+- for any function g(x) whose recursive call is on a subproblem x-1, then linear time 
+- if however the recursive call starts to branch horizontally within each Dimension, then the time complexity will exceed linear time.
+```python
+# Recursive Call Exceeding Linear Time
+
+def nonLinearRecursiveCall(x):
+    if x < 0:
+        break
+    elif x % 2 == 0:
+        y = x
+        y = y*2
+        x -= .0001
+        return nonLinearRecusiveCall(x)
+    else:
+        y = x
+        drawCircle(x,y)
+        return nonLinearRecusriveCall(y)
+```
+        
+  
+                                                         
 ___________
 
 ####Development Plan, Generic
