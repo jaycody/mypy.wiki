@@ -17,12 +17,12 @@ means ==> the number of steps to run f(x) is linear with respect to |x|, the siz
 #####Constant Time O(1)
 - not dependent on the size of the input
 ```python
-# O(1)  -- Constant Time
+"""O(1)  -- Constant Time"""
 def constantTime(x):
     return x
 ```
 ```python
-# O(3) -- Constant Time
+"""O(3) -- Constant Time"""
 def constantTime(x):
     y = x + 1
     return y
