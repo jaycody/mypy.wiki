@@ -10,6 +10,97 @@ ______________________
 
 _______________
 
+###Exceptions
+- when the unexpected happens
+
+#####exception types
+- **SyntaxError** - Python can't parse program
+- **NameError** - local or global variable name not found
+- **AttributeError** - attribute reference fails
+- **TypeError** - operand doesn't have correct type
+- **ValueError** - operand type okay, but value is illegal
+- **IOError** - IO system reports malfunction (e.g. file not found)
+
+#####'try' **HANDLERS** for **ANY** exception
+```python
+try:
+  f = open('numbers.txt')
+except:
+  raise Exception ('Can't open this file')
+```
+
+#####Handling Specific Exceptions
+- usually handlers are meant to deal with a specific type of exception
+- Handling IO Errors:
+```python
+# Handling IO Errors
+try:
+  f = open('numbers.txt')
+
+except IOError, e:
+  print "Can't open file: " + str(e)
+
+```
+
+#####str(e)
+- prints out Python's error code
+
+#####Other Extensions:
+- **else:**  
+  - body of this clause executes when **try** body completes with NO error
+- **finally:**
+  - body of this clause is **ALWAYS** executed after **try**, **else**, and **except** clauses (even if they raised another error or execute a __break__, __continue__ or __return__
+  - useful for clean-up code that should be run no matter what
+
+```python
+def divide(x, y):
+  try:
+    result = x/y
+  except ZeroDivisionError, e:
+    print "Can't divide by ZERO!!" + str(e)
+  else:
+    print "result is", result
+  finally:
+    print "executing the **finally** clause
+```
+
+```python
+try:
+  # attempt this code
+
+except HandlerName, e:
+  # is this type of error is raised, do this code here....
+  # also print the python error
+  print str(e)
+
+except otherHandlerName, e:
+  # if this error, then do this....
+  # print str(e)
+
+else:
+  # if try: works, then do this....
+
+finally:
+  # no matter what, do this
+
+
+"""
+try:
+  # try this
+except FooError, e:
+  # if it fails Foo, do this
+except BazError, e:
+  # if it fails Baz, do this
+else:
+  # if it doesn't fail, do this
+finally:
+  # always do this
+"""
+```
+
+
+_____________________________________
+
 ###Assert Type
 - ask whether a variable is of a certain type before letting the show go on  
 
