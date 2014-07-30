@@ -1,6 +1,11 @@
 >quick reference for misc Python info
 _____________________________
 
+####Big O Notation
+
+
+___________
+
 ####Development Plan, Generic
 1. Start by writing a small program with no function definitions
 2. Once the program is working, **encapsulate** it in a function and give it a name
