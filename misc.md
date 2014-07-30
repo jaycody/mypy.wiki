@@ -20,6 +20,8 @@ means ==> the number of steps to run f(x) is linear with respect to |x|, the siz
 # O(1)  -- Constant Time
 def constantTime(x):
     return x
+
+# Constant time is Big-O of 1 --> O(1)
 ```
 
 ```python
@@ -27,6 +29,8 @@ def constantTime(x):
 def constantTime(x):
     y = x + 1
     return y
+# Constant Time is Big-O of 1 --> O(1)
+
 ```
 
 #####O(lg n)  --  Logarithmic Time
@@ -57,6 +61,7 @@ def logTimeSearch(searchTerm, x):
         return logTimeSearch(searchTerm, x[:midpointIndex])   # new list from start to midway of previous list
     else:
         return False
+# Logarithmic Time is Big-O of log n --> O(lg n)
 ```
 
 #####O(n)  --  Linear Time
@@ -68,6 +73,8 @@ def linearTime(x):
     '''Iterate once through all elements in x'''
     for item in x:
         print item
+
+# Linear Time is Big-O of n --> O(n)
 ```
 
 #####O(n lg n)  --  Loglinear Time
@@ -85,6 +92,8 @@ def logLinearSort(listX):
     ## Implement LogLinear Search Method HERE
     ##
     ##
+
+# LogLinear Time is Big-O of n log n --> O(n lg n)
 ```
 
 
