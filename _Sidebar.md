@@ -21,7 +21,7 @@
     * [RIDE]
 * [[style guide]]
 * [[misc]]
-  * [Big O Notation]
+  * [Big-O Notation]
   * [dev plan]
   * [sys.exit for incremental dev]
   * [-tt flag]
@@ -33,7 +33,7 @@
 * [[references]]
 
 
-[Big O Notation]:https://github.com/jayjaycody/mypy/wiki/misc#big-o-notation
+[Big-O Notation]:https://github.com/jayjaycody/mypy/wiki/misc#big-o-notation
 [exceptions]:https://github.com/jayjaycody/mypy/wiki/Python-Testing#exceptions
 [RIDE]:https://github.com/robotframework/RIDE
 [robot framework]:https://github.com/robotframework/robotframework
