@@ -83,6 +83,7 @@ def linearTime(x):
 #####O(n lg n)  --  Loglinear Time
 - LogLinear Time is Big-O of n log n --> O(n lg n)
 - fastest time bound for **sorting** a list of elements
+- Merge Sort is O(n lg n)
 ```python
 # O(n lg n)  --  Loglinear Time
 
