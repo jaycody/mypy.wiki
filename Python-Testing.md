@@ -319,7 +319,7 @@ OK
 # replace the last two lines of the above example code with the following:
 
 suite = unittest.TestLoader().loadTestsFromTestCase(TestSequenceFunctions)
-unittest = TextTestRunner(verbosity=2).run(suite)
+unittest.TextTestRunner(verbosity=2).run(suite)
 ```
 - the amended example code returns the following
 ```python
