@@ -385,6 +385,11 @@ assertNotIn(a, b)         # a not in b
 
 assertIsInstance(a, b)    # isinstance(a, b)
 assertNotIsInstance(a, b) # not isinstance(a, b)
+
+assertRaises(exception)
+assertRaises(exception, callable function, arguments, keyword argument)   
+                          # function(*argument, keyword) raises exception
+
 ```
 
 ________________
