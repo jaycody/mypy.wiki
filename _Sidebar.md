@@ -14,6 +14,7 @@
   * [exceptions]
   * [doctest]
   * [unittest]
+    * [assert methods]
   * [nose]
   * [pytest]
   * [lettuce]
@@ -33,6 +34,8 @@
 * [[references]]
 
 
+
+[assert methods]:https://github.com/jayjaycody/mypy/wiki/Python-Testing#assert-methods
 [Big-O Notation]:https://github.com/jayjaycody/mypy/wiki/misc#big-o-notation
 [exceptions]:https://github.com/jayjaycody/mypy/wiki/Python-Testing#exceptions
 [RIDE]:https://github.com/robotframework/RIDE
