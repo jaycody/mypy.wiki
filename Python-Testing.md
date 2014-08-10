@@ -253,11 +253,6 @@ __________________
 - **run()** accepts a TestCase or a TestSuite object as a parameter
 - returns an object
 
-#####list unittest command line options:
-```python
-python -m unittest -h
-```
-
 #####unittest examples:
 ```python
 # short script to test three functions from the random module
@@ -337,6 +332,29 @@ Ran 3 tests in 0.110s
 
 OK
 ```
+
+#####Command-Line Interface
+- to list unittest command line options:
+```python
+python -m unittest -h
+```
+- use the **unittest** module (with -v for verbosity) directly in command line to run tests on other **modules, classes, or individual test methods**
+```python
+# run test module
+python -m unittest -v test_moduleFoo1 test_module2
+```
+```python
+# run test class
+python -m unittest -v test_moduleFoo.TestClass
+```
+```python
+# run test method
+python -m unittest -v test_module.TestClass.test_method_bar
+```
+
+#####Command-Line Options
+
+
 ________________
 
 ###nose
