@@ -389,9 +389,36 @@ assertNotIsInstance(a, b) # not isinstance(a, b)
 assertRaises(exception)
 assertRaises(exception, callable function, arguments, keyword argument)   
                           # function(*argument, keyword) raises exception
+```
+#####assertRaises(exception, callable function, argument, keyword argument)
+- checks that callable function raises the specified error when passed a specified set of parameters
+```python
+from unittest import TestCase, main
 
+class int_tester(unittest.TestCase):
+  def test_int_from_string(self):
+    self.assertRaises(ValueError, int, '8ca2', base = 16)
+
+if __name__ == '__main__'
+  unittest.main()
 ```
 
+#####FAIL
+- when all else fails, call fail()
+- when the code calls fail(), the test fails
+```python
+from unittest import TestCase, main
+
+class failTester(unittest.TestCase):
+  def test_fail(self):
+    if not (2 < 100):
+      self.fail('generic message expressing why this condition failed')
+
+if __name__ == '__main__':
+  unittest.main()
+```
+
+    
 ________________
 
 ###nose
