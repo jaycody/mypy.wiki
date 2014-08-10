@@ -353,7 +353,13 @@ python -m unittest -v test_module.TestClass.test_method_bar
 ```
 
 #####Command-Line Options
+```cli
+-b, --buffer     # only echo failed tests
 
+-c, --catch      #control-c during the test waits for the current test to end
+
+-f, --failfast   #stop the test run on the first error
+```
 
 ________________
 
