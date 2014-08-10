@@ -361,6 +361,32 @@ python -m unittest -v test_module.TestClass.test_method_bar
 -f, --failfast   #stop the test run on the first error
 ```
 
+####Assert Methods
+- TestCase class provides methods to check for and report failures
+- all the assert methods (except assertRaises() and assertRaisesRegexp()) accept a msg argument that is used as the error message on failure.
+```python
+
+# Assert Methods          | Checks That
+
+assertEqual(a, b)         # a == b
+assertIsNotEqual(a, b)    # a != b
+
+assertTrue(x)             # bool(x) is True
+assertFalse(x)            # bool(x) is False
+
+assertIs(a, b)            # a is b
+assertIsNot(a, b)         # a is not be
+
+assertIsNone(x)           # x is None
+assertIsNotNone(x)        # x is not None
+
+assertIn(a, b)            # a in b
+assertNotIn(a, b)         # a not in b
+
+assertIsInstance(a, b)    # isinstance(a, b)
+assertNotIsInstance(a, b) # not isinstance(a, b)
+```
+
 ________________
 
 ###nose
