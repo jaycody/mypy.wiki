@@ -226,19 +226,53 @@ __________________
 
 
 ###unittest
-- Unit Testing Framework
-    - test fixture - represents prep needed to perform one or more tests
-    - test case - smallest unit of testing
-    - test suite - implmented with TestSuite class
-    - test runner - executes the test and provides the feedback
-    - to list all command line options:
+- the Python unit testing framework (sometimes referred to as 'PyUnit', is a Python version of JUnit, by Kent Beck and Erich Gamma.  JUnit is, in turn, a Java version of Kent's Smalltalk testing framework.
+- features:
+  - supports test automation
+  - sharing of setup and shutdown code for tests
+  - aggregation of tests into collections
+  - independence of the tests from the reporting framework.
+  - the **unittest** module provides classes that make it easy to support these features for a set of tests.
+- the **unittest** module supports the following test related concepts:
+  - **test fixture** - represents prep needed to perform one or more tests, or any associated cleanup actions.  this may include creating temporary databases or starting a server process.
+  - **test case** - smallest unit of testing.  it checks a specific response to a particular set of inputs.  **unittest** provides a base class, **TestCase**, which can be used to create new test cases.
+  - **test suite** - a collection of test cases, test suites or both.  Used to aggregates tests that should be executed together.  Implemented with TestSuite class
+  - **test runner** - the component which executes the test and provides the feedback.  May be a GUI or text interface.
+
+#####TestCase and FunctionTestCase classes
+- support the test case and test fixture concepts
+- use **TestCase** when creating a new test case
+- use **FunctionTestCase** when integrating existing code with a unittest-driven framework.
+
+#####TestSuite class
+- used to implement test suites.
+- allows for aggregation of tests
+
+#####TestRunner object
+- the TestRunner object provides a single function:  **run()**
+- **run()** accepts a TestCase or a TestSuite object as a parameter
+- returns an object
+
+#####list unittest command line options:
 ```python
 python -m unittest -h
 ```
+
+#####unittest examples:
+```python
+# short script to test three functions from the random module
+
+import random
+import unittest
+
+class TestSequenceFunctions(unittest.TestCase):
+```
+
+
 ________________
 
 ###nose
-
+- Third-party unit test framework (like py.test) with a lighter-weight syntax for writing tests.
 _______________
 
 ###pytest
