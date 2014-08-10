@@ -266,9 +266,77 @@ import random
 import unittest
 
 class TestSequenceFunctions(unittest.TestCase):
+
+  def setUp(self):
+    """Generate Test Fixture:  a list containing a sequence of numbers 0-9"""
+    self.seq = range(10)
+
+  def test_shuffle(self):
+    """verify shuffled sequence still contains all elements"""
+    random.shuffle(self.seq)
+    self.seq.sort()
+    self.assertEqual(self.seq, range(10))
+
+    # Raise an exception for an immutable sequence
+    self.assertRaises(TypeError, random.shuffle, (1,2,3))
+
+  def test_choice(self):
+    """verify that a randomly chosen element from the sequence exists in the sequence"""
+    element = random.choice(self.seq)
+    self.assertTrue(element in self.seq)
+
+  def test_sample(self):
+    """Not entirely sure how or what this is testing"""
+    with self.assertRaises(ValueError):
+      random.sample(self.seq, 20)
+    for element in random.sample(self.seq, 5):
+      self.assertTrue(element in self.seq)
+
+if __name__ == '__main__':
+  unittest.main()
 ```
 
+#####notes on the above example:
+- a testcase is created by subclassing unittest.TestCase
+- individual tests are defined with methods whose names start with 'test'
+- the naming convention informs the test runner about which methods represent tests
+- the crux of each test is a call to the following assertions:
+    - **assertEqual()** to check for an expected result
+    - **assertTrue()** to verify a condition
+    - **assertRaises()** to verify that an expected exception gets raised.
+    - these methods are used INSTEAD of the standard **assert** statement so the test runner can accumulate all the test results and produce a report.
+- when a **setup()** method is defined, the test runner with run that method prior to each test.
+- **tearDown()** method defines what the test runner will invoke at the end of each test.
+- in the above example, **setup()** was used to generate a new sequence of range 10 for every test
+- the final block shows a simple way to run the tests:   
+    - **unittest.main()** provides a command-line interface to the test script.  When run from the command line, the above script creates this report:
+```cli
+***
+-------------------------------------------------------------
+Ran 3 tests in 0.0000s
 
+OK
+```
+
+#####running the tests with finer control
+- instead of unittest.main(), use the following methods for finer control and more precise output
+```python
+# replace the last two lines of the above example code with the following:
+
+suite = unittest.TestLoader().loadTestsFromTestCase(TestSequenceFunctions)
+unittest = TextTestRunner(verbosity=2).run(suite)
+```
+- the amended example code returns the following
+```python
+test_choice (__main__.TestSequenceFunctions) ... ok
+test_sample (__main__.TestSequenceFunctions) ... ok
+test_shuffle (__main__.TestSequenceFunctions) ... ok
+
+--------------------------------------------------------------------------------
+Ran 3 tests in 0.110s
+
+OK
+```
 ________________
 
 ###nose
@@ -276,7 +344,7 @@ ________________
 _______________
 
 ###pytest
-
+- Third-party unit test framework (like nose) with a lighter-weight syntax for writing tests.
 
 _______________
 
