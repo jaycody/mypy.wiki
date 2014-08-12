@@ -15,7 +15,7 @@
   * [doctest]
   * [unittest]
     * [assert methods]
-  * [nose]
+  * [[nose]]
   * [pytest]
   * [lettuce]
   * [robot framework]
