@@ -4,7 +4,7 @@ ______________________
 - [exceptions](https://github.com/jayjaycody/mypy/wiki/Python-Testing#exceptions)
 - [doctest](https://github.com/jayjaycody/mypy/wiki/Python-Testing#doctest)
 - [unittest](https://github.com/jayjaycody/mypy/wiki/Python-Testing#unittest)
-- [nose](https://github.com/jayjaycody/mypy/wiki/Python-Testing#nose)
+- [[nose]]
 - [pytest](https://github.com/jayjaycody/mypy/wiki/Python-Testing#pytest)
 - [lettuce](https://github.com/jayjaycody/mypy/wiki/Python-Testing#lettuce)
 - [robot](https://github.com/jayjaycody/mypy/wiki/Python-Testing#robot-framework)
@@ -421,7 +421,7 @@ if __name__ == '__main__':
     
 ________________
 
-###nose
+###[[nose]]
 - Third-party unit test framework (like py.test) with a lighter-weight syntax for writing tests.
 _______________
 
