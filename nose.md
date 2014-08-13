@@ -109,6 +109,22 @@ $ nosetests -w location/ -w otherlocation/
 
 #####-vv: verbose AND test discovery info
 
+#####--logging-level=DEFAULT
+- set the log level to capture
+
+#####-V, --version
+- output nose version and exit
+
+#####-P, --plugins
+
+#####-c=FILES, --config=FILES
+- load configuration from  config files.  May be specified multiple times; in that case, all config files will be loaded and combined
+
+#####-w=WHERE, --where=WHERE
+- look for tests in this directory
+
+_______________________________________________
+
 ####Specify a list of tests to run:
 - specify specific tests from command line
 - the following only runs test_b found in simple/tests/test_stuff.py
@@ -167,8 +183,11 @@ _____________
 
 ###Plug-ins
 - one of the key features.  If you want nose to do something, look for its plug-in
+- to verify plug-in installation:
+```
+$ nosetests -vv --plugins
+```
 
 
 
 ________________
-
