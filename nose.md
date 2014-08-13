@@ -11,7 +11,7 @@ $ pip install nose
 $ nosetests -v foo.py
 ```
 
-#####simple assertion test
+#####single test function
 ```python
 # test_b.py
 def test_b():
@@ -21,6 +21,23 @@ def test_b():
 ```
 $ nosetests -v test_b.py
 ```
+#####class containing multiple test functions
+```python
+# nose test class with test functions
+
+class TestExampleClass:
+  
+  def test_a_of_TestClass(self):
+    assert 'a' == 'a'            # notice: no 'self dot assert' as with unittest
+  
+  def test_b_of_TestClass(self):
+    assert 'b' == 'b'            # no 'self.assert'
+
+# nose framework obviates the need for boilerplate
+# no boiler plate name == main
+# no unittest.main()
+```
+
 #####compared to unittest framework:
 - requires far less boiler plate
 - unittest version of previous nose test example
