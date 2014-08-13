@@ -122,3 +122,18 @@ $ nosetests -vv -w /jayjaycody/mypy/python-testing nose-tests.py:test_b
 
 $ nosetests -vv -w /jayjaycody/mypy/python-testing nose-tests.py:testExampleTwo.test_example2
 ```
+
+_____________________
+
+###Running doctests in nose
+- the doctest plug-in for nose adds doctes discovery into nose -- all non-test packages are scanned for doctests
+- to use doctest plug-in
+```
+$ nosetests --with-doctest
+```
+- running doctests from mypy directory: google-py/basic 
+```
+$ nosetests -w /jayjaycody/mypy/google-py/basic/ list1.py --with-doctest -vv
+```
+- by default, nose only looks for doctests in non-test code.  to search for doctests in test code as well, add:
+#####--doctest-tests:  search for doctests in test code as well
