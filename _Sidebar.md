@@ -21,7 +21,7 @@
     * [lettuce]
     * [robot framework]
       * [RIDE]
-  * [API CLI interface adapters]
+  * [[API CLI interface adapters]]
 * [[style guide]]
 * [[misc]]
   * [Big-O Notation]
