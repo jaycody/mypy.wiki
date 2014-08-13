@@ -221,4 +221,9 @@ if __name__ == '__main__':
   unittest.main()
 ```
 
-    
+####Test Discovery:
+- with more than one test files, instead of running each separately, use test discovery
+- to run ALL unit tests in a single module 'simple_example.py'
+```cli
+$ python -m unittest discover -v simple_example
+```
