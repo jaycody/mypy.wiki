@@ -89,8 +89,7 @@ $ nosetesst -vv test_example.py
 _________________________
 
 ###nose command line
-####-w
-- specify the working directory
+#####-w: specify the working directory
 - to run a test in **./location/
 ```
 $ nosetests -w location/
@@ -99,4 +98,17 @@ $ nosetests -w location/
 ```
 $ nosetests -w location/ -w otherlocation/
 ```
-####-s
+
+#####-s:  Not capturing stdout
+- by default, nose captures **all** output and only presents failed tests
+
+#####-v: verbose
+
+#####-vv: verbose AND test discovery info
+
+####Specify a list of tests to run:
+- specify specific tests from command line
+- the following only runs test_b found in simple/tests/test_stuff.py
+```
+$ nosetests -w simple tests/test_stuff.py:test_b
+```
