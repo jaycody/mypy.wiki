@@ -56,3 +56,34 @@ if __name__ == '__main__':
 ```
 $ python -m unittest -v test_b.py
 ```
+________________________
+
+####Test Fixtures in NOSE
+- establish the necessary preconditions for the test (create objects, open dbs, find files, etc)
+- then cleanup the test moop in prep for the next test
+ 
+_______________________
+
+####Test Discovery and Execution
+- before running a test, nose must find the tests
+- nose has a set rule for discovering tests
+- nose has a fixed protocol for running the found tests
+- the rule and protocol for discovery and execution can be modified with plugins, but here are the defaults
+
+#####Discovery
+- nose only looks under the working (normally the current) directory unless otherwise specified with '-w' flag in command line
+- within the working directory, looks for any directory, file, module. or package that match the test pattern.
+- once a test module is found, it is loaded, the setup fixtures are created, and the module is examined for test functions and classes that match the test pattern
+- test fixtures on test modules are only run once
+- all tests will run even if some of theme fail
+- to make sure that nose is finding a test, add simple asserts to module
+```
+assert 0
+```
+- nose only run tests that are properly named AND are within directory or package hierarchies that nose is transversing.
+- use -vv for verbose output of nose's test discovery output
+```
+$ nosetesst -vv test_example.py
+```
+  
+_________________________
