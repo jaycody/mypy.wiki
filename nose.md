@@ -217,7 +217,14 @@ assert 0
 ```
 $ nosetesst -vv test_example.py
 ```
-  
+
+#####naming conventions for discovery
+- test modules:  start with 'test_'
+- test functions: start with 'test_'
+- test classes start with 'Test'
+- test methods start with 'test_'
+- all packages with test code have an init.py file
+
 _________________________
 
 ###nose command line
@@ -292,6 +299,12 @@ $ nosetests -w /jayjaycody/mypy/google-py/basic/ list1.py --doctest-tests -vv
 
 ____________________
 
+###Running unittests from nose:
+- nose finds and runs unittests with no problem
+```cli
+$ nosetests test_um_unittest.py
+```
+
 ###Running Nose Programmatically
 - run nose inside Python code using **nose.run()**
 ```python
@@ -315,6 +328,17 @@ _____________
 - to verify plug-in installation:
 ```
 $ nosetests -vv --plugins
+```
+
+___________________________
+
+####Nose assert_equals
+- more precise than what I've used in most previous examples:
+```python
+assert 'b' == 'b'
+
+# more precise feedback upon failure =
+assert_equals('b', 'b')
 ```
 
 
