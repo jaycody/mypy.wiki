@@ -8,7 +8,7 @@ $ pip install nose
 
 #####deploy test runner from command line 
 ```
-$ nosetests foo.py
+$ nosetests -v foo.py
 ```
 
 #####simple assertion test
@@ -19,7 +19,7 @@ def test_b():
 ```
 - then run nose test from command line:
 ```
-$ nosetests test_b.py
+$ nosetests -v test_b.py
 ```
 #####compared to unittest framework:
 - requires far less boiler plate
