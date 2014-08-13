@@ -1,7 +1,10 @@
 > unit test discovery and test execution framework
+tagline:  'nose extends unittest to make testing easier'
 _______________________
 
-#####notes from Titus Brown's [Introduction to Nose](http://ivory.idyll.org/articles/nose-intro.html)
+#####notes from: 
+- Titus Brown's [Introduction to Nose](http://ivory.idyll.org/articles/nose-intro.html)
+- Brian Okken's [nose introduction](http://pythontesting.net/framework/nose/nose-introduction/)
 ____________
 
 #####install nose
@@ -15,6 +18,7 @@ $ nosetests -v foo.py
 ```
 
 #####single test function
+- no boilerplate! no api (until you get to fixtures)
 ```python
 # test_b.py
 def test_b():
@@ -24,6 +28,17 @@ def test_b():
 ```
 $ nosetests -v test_b.py
 ```
+- another simple example test function
+```python
+from unnecessary_math import multiply
+
+def test_numbers_3_4():
+  assert multiply(3,4) == 12
+
+def test_strings_a_3():
+  assert multiply('a',3) == 'aaa'
+```
+
 #####class containing multiple test functions
 ```python
 # nose test class with test functions
@@ -62,8 +77,122 @@ $ python -m unittest -v test_b.py
 ________________________
 
 ####Test Fixtures in NOSE
+- Nose extends the unittest fixture model of setup/teardown
 - establish the necessary preconditions for the test (create objects, open dbs, find files, etc)
 - then cleanup the test moop in prep for the next test
+- add nose code to run:
+  - at the beginning and end of a **module of test code**
+    - **setup_module/teardown_module**
+  - at the beginning and end of a class of test methods
+    - **setup_class/teardown_class**
+    - requires the correct naming tools AND the **@classmethod** decorator
+  - before and after a test function call 
+    - **setup_function/teardown_function**
+    - use any name, but requires the **@with_setup** decorator
+  - before and after a test method call
+    - **setup/teardown**
+    - requires using the correct name
+
+#####easiest fixtures to add ==> functions:
+- **setup_module()** function: runs before anything else in the file
+- **teardown_module()** function: runs after everything else in the file
+
+#####fixtures with classes:
+- **setup()** method: runs before every test method
+- **teardown()** method: runs after every test method
+
+#####@with_setup for non-class based test functions to use setup/teardown
+- requires importing 'with_setup' decorator
+```python
+from nose import with_setup  #optional
+
+def my_setup_function():
+  pass
+
+def my_teardown_fucntion():
+  pass
+
+@with_setup(my_setup_function, my_teardown_function)
+def test_numbers_3_4():
+  assert multiply(3,4) == 12
+
+@with_setup(my_setup_function, my_teardown_function)
+def test_strings_a_3():
+  assert multiply('a',3) == 'aaa'
+```
+
+#####@classmethod decorator for class use of setup/teardown
+- make sure the methods are class methods
+```python
+# fixtures for classes
+
+class TestUM:
+
+  @classmethod
+  def setup_class(cls):
+    print ("setup_class() before any methods in this class")
+
+  @classmethod
+  def teardown_class(cls):
+    print ("teardown_class() after any methods in this class")
+```
+- combined example of function, class, and module nosetest syntax:
+  - run with **-s** option to turn off output capture, which will show the order of the fixture calls
+```python
+
+from nose import with_setup # optional
+
+from unnecessary_math import multiply
+
+def setup_module(module):
+    print ("") # this is to get a newline after the dots
+    print ("setup_module before anything in this file")
+
+def teardown_module(module):
+    print ("teardown_module after everything in this file")
+
+def my_setup_function():
+    print ("my_setup_function")
+
+def my_teardown_function():
+    print ("my_teardown_function")
+
+@with_setup(my_setup_function, my_teardown_function)
+def test_numbers_3_4():
+    print 'test_numbers_3_4  <============================ actual test code'
+    assert multiply(3,4) == 12
+
+@with_setup(my_setup_function, my_teardown_function)
+def test_strings_a_3():
+    print 'test_strings_a_3  <============================ actual test code'
+    assert multiply('a',3) == 'aaa'
+
+
+class TestUM:
+
+    def setup(self):
+        print ("TestUM:setup() before each test method")
+
+    def teardown(self):
+        print ("TestUM:teardown() after each test method")
+
+    @classmethod
+    def setup_class(cls):
+        print ("setup_class() before any methods in this class")
+
+    @classmethod
+    def teardown_class(cls):
+        print ("teardown_class() after any methods in this class")
+
+    def test_numbers_5_6(self):
+        print 'test_numbers_5_6()  <============================ actual test code'
+        assert multiply(5,6) == 30
+
+    def test_strings_b_2(self):
+        print 'test_strings_b_2()  <============================ actual test code'
+        assert multiply('b',2) == 'bb'
+```
+
  
 _______________________
 
