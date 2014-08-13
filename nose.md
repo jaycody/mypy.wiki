@@ -136,4 +136,8 @@ $ nosetests --with-doctest
 $ nosetests -w /jayjaycody/mypy/google-py/basic/ list1.py --with-doctest -vv
 ```
 - by default, nose only looks for doctests in non-test code.  to search for doctests in test code as well, add:
+
 #####--doctest-tests:  search for doctests in test code as well
+```
+$ nosetests -w /jayjaycody/mypy/google-py/basic/ list1.py --doctest-tests -vv
+```
