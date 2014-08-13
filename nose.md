@@ -1,6 +1,9 @@
 > unit test discovery and test execution framework
 _______________________
 
+#####notes from Titus Brown's [Introduction to Nose](http://ivory.idyll.org/articles/nose-intro.html)
+____________
+
 #####install nose
 ```
 $ pip install nose
@@ -156,4 +159,16 @@ nose.run()
 ### do other stuff
 ```
 - by default, nose picks up on sys.argv
-- left off [HERE](http://ivory.idyll.org/articles/nose-intro.html)
+- to pass in arguments, use:
+```python
+nose.run(argv=args)
+```
+_____________
+
+###Plug-ins
+- one of the key features.  If you want nose to do something, look for its plug-in
+
+
+
+________________
+
