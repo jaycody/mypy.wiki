@@ -112,3 +112,12 @@ $ nosetests -w location/ -w otherlocation/
 ```
 $ nosetests -w simple tests/test_stuff.py:test_b
 ```
+- run specific test functions from nose-test.py from outside the working directory
+```
+# nosetests [-vv verbose] [-w directory] [specific test]:[specific function]
+$ nosetests -vv -w python-testing nose-tests.py:test_b
+
+$ nosetests -vv -w /jayjaycody/mypy/python-testing nose-tests.py:test_b
+
+$ nosetests -vv -w /jayjaycody/mypy/python-testing nose-tests.py:testExampleTwo.test_example2
+```
