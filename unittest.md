@@ -227,3 +227,33 @@ if __name__ == '__main__':
 ```cli
 $ python -m unittest discover -v simple_example
 ```
+___________
+
+###fixture syntax
+- notes from Brian Okken's post [unittest fixture syntax and flow reference]
+
+####common case examples
+- the most common fixture methods are setUp and tearDown
+- **setUp()** runs before every test
+- **tearDown()** runs after every test
+```python
+import unittest
+import inspect
+
+class TestExample(unittest.TestCase):
+
+  def setUp(self):
+    print('start the test')
+
+  def test_a(self):
+    assertEqual('b' == 'b')
+
+  def tearDown(self):
+    print('test is over')
+```
+
+##left off [here](http://pythontesting.net/framework/unittest/unittest-fixtures/) -  http://pythontesting.net/framework/unittest/unittest-fixtures/
+   
+
+
+[unittest fixture syntax and flow reference]:http://pythontesting.net/framework/unittest/unittest-fixtures/
