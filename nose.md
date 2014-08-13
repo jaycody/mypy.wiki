@@ -87,3 +87,16 @@ $ nosetesst -vv test_example.py
 ```
   
 _________________________
+
+###nose command line
+####-w
+- specify the working directory
+- to run a test in **./location/
+```
+$ nosetests -w location/
+```
+- specify multiple working directories
+```
+$ nosetests -w location/ -w otherlocation/
+```
+####-s
