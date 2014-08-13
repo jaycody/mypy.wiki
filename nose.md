@@ -6,7 +6,7 @@ _______________________
 $ pip install nose
 ```
 
-#####deploy test runner 
+#####deploy test runner from command line 
 ```
 $ nosetests foo.py
 ```
