@@ -17,10 +17,13 @@ $ nosetests foo.py
 def test_b():
   assert 'b' == 'b'
 ```
+- then run nose test from command line:
 ```
 $ nosetests test_b.py
 ```
-- nose test requires far less boiler plate vs unittest framework test runner.
+#####compared to unittest framework:
+- requires far less boiler plate
+- unittest version of previous nose test example
 ```python
 # converted the above nose test example test_b.py into standard unittest format
 import unittest
@@ -32,6 +35,7 @@ class unitTestClass(unittest.TestCase):
 if __name__ == '__main__':
   unittest.main()
 ```
+- then run the unittest from the command line
 ```
 $ python -m unittest -v test_b.py
 ```
