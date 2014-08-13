@@ -28,7 +28,7 @@ $ nosetests -v test_b.py
 class TestExampleClass:
   
   def test_a_of_TestClass(self):
-    assert 'a' == 'a'            # notice: no 'self dot assert' as with unittest
+    assert 'a' == 'a'            # no 'self.assert' (as with unittest)
   
   def test_b_of_TestClass(self):
     assert 'b' == 'b'            # no 'self.assert'
