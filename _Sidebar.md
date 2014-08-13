@@ -13,9 +13,8 @@
 * [[python testing]]
   * [exceptions]
   * [doctest]
-  * [unittest]
-    * [assert methods]
   * Frameworks:  
+    * [[unittest]]
     * [[nose]]
     * [pytest]
     * [lettuce]
@@ -45,9 +44,7 @@
 [lettuce]:https://github.com/jayjaycody/mypy/wiki/Python-Testing#lettuce
 [Test Frameworks]:https://github.com/jayjaycody/mypy/wiki/Python-Testing#test-frameworks
 [dev plan]:https://github.com/jayjaycody/mypy/wiki/misc#development-plan-generic
-[nose]:https://github.com/jayjaycody/mypy/wiki/Python-Testing#nose
 [doctest]:https://github.com/jayjaycody/mypy/wiki/Python-Testing#doctest
-[unittest]:https://github.com/jayjaycody/mypy/wiki/Python-Testing#unittest
 [sys.exit for incremental dev]:https://github.com/jayjaycody/mypy/wiki/misc#sysexit-for-incremental-dev
 [-tt flag]:https://github.com/jayjaycody/mypy/wiki/misc#the--tt-flag
 [name == 'main']:https://github.com/jayjaycody/mypy/wiki/misc#run-as-script-or-module--a-self-check
