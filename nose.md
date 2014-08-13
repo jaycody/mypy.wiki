@@ -141,3 +141,19 @@ $ nosetests -w /jayjaycody/mypy/google-py/basic/ list1.py --with-doctest -vv
 ```
 $ nosetests -w /jayjaycody/mypy/google-py/basic/ list1.py --doctest-tests -vv
 ```
+
+____________________
+
+###Running Nose Programmatically
+- run nose inside Python code using **nose.run()**
+```python
+import nose
+
+### configure paths, etc
+
+nose.run()
+
+### do other stuff
+```
+- by default, nose picks up on sys.argv
+- left off [HERE](http://ivory.idyll.org/articles/nose-intro.html)
