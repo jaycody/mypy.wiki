@@ -344,7 +344,7 @@ if __name__ == '__main__':
 
 -----------
 
-###Tracing Control Flow --> logPoint()
+###Tracing Control Flow --> traceFlow()
 - a homemade utility method to trace the control flow through a test
 
 ####requirements:
@@ -354,15 +354,17 @@ if __name__ == '__main__':
 ####example
 ```python
 # flow tracer
-```python
-# thank you Brian Okken
+# from Brian Okken's logPoint()
 
 import inspect
 
 def traceFlow():
-  """Trace control flow through unit tests"""
-  currentTest = self.id().split('.')[-1]   # get test name.  split id() into list and use the last element
-  callingFunction = inspect.stack()[1][3]  # get fixture.
+  """Trace control flow through unit tests
+  Get name of current test.  split id() into list and use the last element
+  Get name of current function (fixture).
+  """
+  currentTest = self.id().split('.')[-1]   
+  callingFunction = inspect.stack()[1][3]
   print "in%s - %s()" % (currentTest, callingFunction)
 ```
  
