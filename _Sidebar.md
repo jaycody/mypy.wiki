@@ -17,6 +17,7 @@
     * [CLI]
     * [assert methods]
     * [fixture syntax]
+    * [Trace Control Flow]
   * [[nose]]
   * [pytest]
   * [lettuce]
@@ -37,6 +38,7 @@
 * [[references]]
 
 
+[Trace Control Flow]:https://github.com/jayjaycody/mypy/wiki/unittest#tracing-control-flow----traceflow
 [assert methods]:https://github.com/jayjaycody/mypy/wiki/unittest#assert-methods
 [CLI]:https://github.com/jayjaycody/mypy/wiki/unittest#command-line-options
 [fixture syntax]:https://github.com/jayjaycody/mypy/wiki/unittest#fixture-syntax
