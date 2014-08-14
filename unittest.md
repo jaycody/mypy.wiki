@@ -232,6 +232,46 @@ ___________
 ###fixture syntax
 - notes from Brian Okken's post [unittest fixture syntax and flow reference]
 
+#####fixtures for **test methods**
+```python
+def setUp():
+  # prepare for test
+
+def tearDown():
+  # clean up after test
+```
+
+#####fixtures for a **class of tests**
+```python
+class TestFixtures(unittest.TestCase):
+
+  @classmethod
+  def setUpClass(cls):
+    """Called once before any test in this class of tests (suite)"""
+
+  @classmethod
+  def tearDownClass(cls):
+    """Called once after all tests have run"""
+
+  def setUp(self):
+    """Called before each test for all tests in this class"""
+
+  def tearDown(self):
+    """Called after each test for all tests in this class"""
+
+  def test_a(self):
+    """Run this test once"""
+```
+
+#####fixtures for a **module of tests**
+```python
+def setUpModule():
+  """Called once, before anything else in the module"""
+
+def tearDownModule():
+  """Called once, after everything else in the module"""
+```
+
 ####common case examples
 - the most common fixture methods are setUp and tearDown
 - **setUp()** runs before every test
