@@ -14,6 +14,9 @@
   * [exceptions]
   * [doctest] 
   * [[unittest]]
+    * [CLI]
+    * [assert methods]
+    * [fixture syntax]
   * [[nose]]
   * [pytest]
   * [lettuce]
@@ -34,7 +37,9 @@
 * [[references]]
 
 
-
+[assert methods]:https://github.com/jayjaycody/mypy/wiki/unittest#assert-methods
+[CLI]:https://github.com/jayjaycody/mypy/wiki/unittest#command-line-options
+[fixture syntax]:https://github.com/jayjaycody/mypy/wiki/unittest#fixture-syntax
 [assert methods]:https://github.com/jayjaycody/mypy/wiki/Python-Testing#assert-methods
 [Big-O Notation]:https://github.com/jayjaycody/mypy/wiki/misc#big-o-notation
 [exceptions]:https://github.com/jayjaycody/mypy/wiki/Python-Testing#exceptions
