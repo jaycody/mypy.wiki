@@ -27,6 +27,7 @@
   * [git hooks]
 * [[selenium webdriver]]
   * [locating elements]
+  * [best practices]
 * [[style guide]]
 * [[misc]]
   * [Big-O Notation]
@@ -42,7 +43,7 @@
 
 
 
-
+[best practices]:https://github.com/jayjaycody/mypy/wiki/selenium-webdriver#best-practices
 [locating elements]:https://github.com/jayjaycody/mypy/wiki/selenium-webdriver#locating-elements
 [Trace Control Flow]:https://github.com/jayjaycody/mypy/wiki/unittest#tracing-control-flow----traceflow
 [assert methods]:https://github.com/jayjaycody/mypy/wiki/unittest#assert-methods
