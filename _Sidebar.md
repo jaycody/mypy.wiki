@@ -9,6 +9,8 @@
     - [sort by value](https://github.com/jayjaycody/mypy/wiki/pyhelp#sort-dict-by-value)
   - [[tuples]]
   - [file objects](https://github.com/jayjaycody/mypy/wiki/pyhelp#file-objects)
+* [[selenium webdriver]]
+  * [locating elements]
 * [[docstring]]
 * [[python testing]]
   * [exceptions]
@@ -25,8 +27,6 @@
     * [RIDE]
   * [[API CLI interface adapters]]
   * [git hooks]
-* [[selenium webdriver]]
-  * [locating elements]
 * [[style guide]]
 * [[misc]]
   * [Big-O Notation]
