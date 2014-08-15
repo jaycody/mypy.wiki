@@ -23,7 +23,7 @@ driver.find_element_by_name(<element name>)
 driver.find_element_by_class_name(<element class>)
 ```
 
-####by tage name
+####by tag name
 ```python
 # locates an element using the html tag
 driver.find_element_by_tag_name(<htmltagname>)
