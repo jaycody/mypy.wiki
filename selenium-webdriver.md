@@ -92,3 +92,7 @@ driver.find_element_by_xpath(<xpath query expression>)
 ###Non-Selenium Testing Techniques
 - urllib2 (like Martin used in padospeed)
 
+###Best Practices (see SauceLabs LeadDeveloper's youTube talk)
+1. Don't use selenium unless you have to
+2. DRY - do not repeat yourself
+
