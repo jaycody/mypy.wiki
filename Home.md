@@ -4,10 +4,10 @@ _________________________
 
 ####[[python gongfu]]  
 ####[[pyhelp]]
-####[[selenium webdriver]]
 ####[[docstring]]
 ####[[python testing]]
 ####[[unittest]]  
+####[[selenium webdriver]]
 ####[[style guide]]
 ####[[misc]]
 ####[[references]]
