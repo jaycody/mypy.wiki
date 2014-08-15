@@ -70,7 +70,14 @@ driver.find_element_by_xpath(<xpath query expression>)
 
 #####find every link on a page
 ```python
-# look for all elements with 'a' tag
+# find search bar
+searchbar = driver.find_element_by_name('q')
+
+# enter search term to the search field and hit RETURN
+searchbar.send_keys('Automation Engineer')
+searchbar.send_keys(Keys.RETURN)
+
+# find every link by looking for 'a' tag and store in to list
 listOfLinks = driver.find_elements_by_tag_name('a')
 
 # iterate through the list of links to print every link
