@@ -26,7 +26,7 @@
   * [[API CLI interface adapters]]
   * [git hooks]
 * [[selenium webdriver]]
-  * [finding elements]
+  * [locating elements]
 * [[style guide]]
 * [[misc]]
   * [Big-O Notation]
@@ -41,6 +41,9 @@
 * [[references]]
 
 
+
+
+[locating elements]:https://github.com/jayjaycody/mypy/wiki/selenium-webdriver#locating-elements
 [Trace Control Flow]:https://github.com/jayjaycody/mypy/wiki/unittest#tracing-control-flow----traceflow
 [assert methods]:https://github.com/jayjaycody/mypy/wiki/unittest#assert-methods
 [CLI]:https://github.com/jayjaycody/mypy/wiki/unittest#command-line-options
