@@ -28,6 +28,7 @@
 * [[selenium webdriver]]
   * [locating elements]
   * [best practices]
+* [[Page Object Model]]
 * [[style guide]]
 * [[misc]]
   * [Big-O Notation]
