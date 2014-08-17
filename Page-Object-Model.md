@@ -11,7 +11,7 @@ _______________________
 - allows tests to run on multiple browsers simultaneously
 
 
-####ex - model a login page:
+####ex - class to model a login page:
 - from [AxialCorps test automation tutorials](http://axialcorps.com/2013/07/11/page-object-model-testing-axial-style-part-2/)
 - for full example including base class page object [page_object_model.py]
 
@@ -40,7 +40,11 @@ class loginPage(Page):
     self.find_element(*self._submit_loc).click()
 ```
 
-####Base Class (for the above example) from which all page models can inherit
+####full ex. includes:
+- **Base Class** from which all page models can inherit
+- **LoginPage Class** to model the login page
+- **test method** can user login?
+- **main()**
 ```python
 from selenium import webdriver
 from selenium.webdriver.common.by import By
@@ -64,14 +68,81 @@ class Page(object):
     return self.driver.find_element(*loc)
 
   def open(self):
-   
-#[left off here](https://gist.github.com/axialmarketsteve/5919625)
- 
+    self._open(self.url)
 
-```
+  def on_page(self):
+    return self.driver.current_url == (self.base_url + self.url)
+
+  def script(self, src):
+    return self.driver.execute_script(src)
+
+  def send_keys(self, loc, value, clear_first=True, click_first=True):
+    try:
+      loc = getattr(self, '_%s' % loc)
+      if click_first:
+        self.find_element(*loc).click()
+      if clear_first:
+        self.find_element(*loc).clear()
+      self.find_element(*loc).send_keys(value)
+    except AttributeError:
+      print '%s page does not have "%s" locator' % (self, loc)
+
+class LoginPage(Page):
+  """Model the login page"""
+
+  url = '/login/'
+
+  # Locators
+  _email_loc = (By.ID, 'id_email')
+  _password_loc = (By.ID, 'id_password')
+  _submit_loc = (By.CSS_SELECTOR, '#sign_in_button')
+
+  # Actions
+  def open(self):
+    self._open(self.url)
+
+  def type_email(self, email):
+    self.find_element(*self._email_loc).send_keys(email)
+
+  def type_password(self, password):
+    self.find_element(*self._password_loc).send_keys(password)
+
+  def submit(self):
+    self.find_element(*self._submit_loc).click()
+
+# tests
+def test_that_user_can_login(driver, username, password):
+  """
+  Test that user identified by the given credentials can login
+  """
+  login_page = LoginPage(driver)
+
+  login_page.open()
+  login_page.type_email(username)
+  login_page.type_password(password)
+  login_page.submit()
+
+  # Verify successful login.  Are we beyond the login page?
+  assert not login_page.on_page(), "Couldn't get past the login page"
+
+def main():
+  try:
+    # Selenium
+    driver = driver.webdriver.Firefox()
+    username = 'scuba.steve@axial.net'
+    password = 'wouldntyouliketoknow'
+    test_that_user_can_login(driver, username, password)
+  finally:
+    # close the browser window
+    driver.close()
+
+if __name__ == '__main__':
+  main()
+
+```   
 
 
-
+_______________________
 
 [AxialCorps test automation tutorials]:http://axialcorps.com/2013/07/11/page-object-model-testing-axial-style-part-2/
 [page_object_model.py]:https://gist.github.com/axialmarketsteve/5919625
