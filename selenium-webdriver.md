@@ -69,6 +69,10 @@ driver.find_element_by_xpath(<xpath query expression>)
 ####Locating Multiple Elements
 
 #####find every link on a page
+- find mypy example:  2_find_all_links.py at:
+```cli
+/jayjaycody/mypy/selenium-cookbook/
+```
 ```python
 # find search bar
 searchbar = driver.find_element_by_name('q')
