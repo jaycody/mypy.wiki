@@ -367,8 +367,59 @@ def traceFlow():
   callingFunction = inspect.stack()[1][3]
   print "in%s - %s()" % (currentTest, callingFunction)
 ```
+__________________________
+
+###full examples
+
+####test_weather.py
+- test case that gets the weather in New York from weather.com
+- from Steve at [AxialMarket]
+```python
+from selenium import webdriver
+from selenium.common.exceptions import NoSuchElementException
+import unittest
+
+class Weather(unittest.TestCase):
+  def setUp(self):
+    self.driver = webdriver.Firefox()
+    self.driver.implicitly_wait(30)
+    self.base_url = "http://www.weather.com/"
+    self.verificationErrors = []     # If empty at teardown, then PASS
+    self.accept_next_alert = True    # and <----this? 
+
+  def test_weather(self):
+    driver = self.driver
+    driver.get(self.base_url + "/")  # why add forward slash?
+    driver.find_element_by_id("typeheadBox").clear()
+    driver.find_element_by_id("typeheadBox").send_keys("New York, New York")
+    driver.find_element_by_css_selector("div.wx-searchButton").click()
+    # Warning:  assertTextPresent may require manual changes
+    self.assertRegexMatches(driver.find_element_by_css_selector("BODY").text, r"^[\s\S]*Forecast for Today[\s\S*$")
+    
+  def is_element_present(self, how, what):
+    try: self.driver.find_element(by=how, value=what)  
+    except NoSuchElementException: return False        # <-- NICE! 
+    return True
+
+  def close_alert_and_get_its_text(self):
+    try:
+      alert = self.driver.switch_to_alert()
+      if self.accept_next_alert:
+        alert.accept()
+      else:
+        alert.dismiss()
+      return alert.text
+    finally: self.accept_next_alert = True
+
+  def tearDown(self):
+    self.driver.quit()
+    self.assertEqual([], self.verificationErrors)
+
+if __name__ == '__main__':
+  unittest.main()
+```
+
  
 
-
-
+[AxialMarket]:https://gist.github.com/axialmarketsteve/5961128
 [unittest fixture syntax and flow reference]:http://pythontesting.net/framework/unittest/unittest-fixtures/
