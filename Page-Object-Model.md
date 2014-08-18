@@ -10,6 +10,35 @@ _______________________
 - reduces repetition
 - allows tests to run on multiple browsers simultaneously
 
+####Each Page Object Contains:
+- For each page of a website, there is one Class that builds an object model of that page:
+- all page classes inherit a fundamental structure from a base class
+- all page classes contain info about the uniqueness of the page to model
+- for each page, the page's class contains 3 standard pieces of info
+  1. **The url of the page.**  - a combination of **base_url** from parent + specific location
+>
+```python
+# url handling:  base class
+url = 'www.baseclass.com'
+
+def _open(self, url):             # Called from within base class
+  self.url = self.base_url + url  #  to add page object url extension to base url
+  self.driver.get(url)
+
+def open(self, url):              # Used by page object children
+  self._open(url)                 #  to pass the url extension e.g. '/specific_page/'
+
+# url handling:  specific_page class 
+url = '/specific_page/
+
+def open(self, url):      # Sends it's unique page url extension to base class
+  self._open(url)         #  where it gets added to base url then opened.
+
+# THUS:  no individual page object has the ability to open a web page.  
+#  Opening a specific webpage is the job of the base class
+```
+
+  2. **The locators**  - selectors of all web elements which enable user interaction
 
 ####ex - class to model a login page:
 - from [AxialCorps test automation tutorials](http://axialcorps.com/2013/07/11/page-object-model-testing-axial-style-part-2/)
