@@ -9,16 +9,23 @@ _______________________
 - allows tests to adapt to changing web app
 - reduces repetition
 - allows tests to run on multiple browsers simultaneously
+- separate test logic from page structure
 
-####Each Page Object Contains:
-- For each page of a website, there is one Class that builds an object model of that page:
-- all page classes inherit a fundamental structure from a base class
-- all page classes contain info about the uniqueness of the page to model
-- for each page, the page's class contains 3 standard pieces of info
-  1. **The url of the page.**  - a combination of **base_url** from parent + specific location
+####Base Class vs Unique_Page Objects:
+- each Unique_Page object relies on a base class parent for fundamental structure and behavior
+- for each Unique_Page of a website, there is a unique Class that builds an object model of that page:
+- each Unique_Page object contains 3 standard pieces of info about the webpage which it models:
+  - **the url for that page**  - e.g. '/login_page/'
+  - **the locators**  
+    - Selectors of all web elements which enable user interaction.
+    - Where complex XPath info for a submit button becomes 'unique_page.submitButton'
+  - **the actions**  - where multi-step use cases become 'unique_page.login'
+
+####Acquire Full URL (base_url + current page)
+- how does base class and page object combine the **base_url** from parent AND remainder of URL from specific page location?
 >
 ```python
-# url handling:  base class
+# base class:  URL handling
 url = 'www.baseclass.com'
 
 def _open(self, url):             # Called from within base class
@@ -28,8 +35,8 @@ def _open(self, url):             # Called from within base class
 def open(self, url):              # Used by page object children
   self._open(url)                 #  to pass the url extension e.g. '/specific_page/'
 
-# url handling:  specific_page class 
-url = '/specific_page/
+# unique_page class:  URL Handling
+url = '/unique_page/'
 
 def open(self, url):      # Sends it's unique page url extension to base class
   self._open(url)         #  where it gets added to base url then opened.
@@ -37,8 +44,6 @@ def open(self, url):      # Sends it's unique page url extension to base class
 # THUS:  no individual page object has the ability to open a web page.  
 #  Opening a specific webpage is the job of the base class
 ```
-
-  2. **The locators**  - selectors of all web elements which enable user interaction
 
 ####ex - class to model a login page:
 - from [AxialCorps test automation tutorials](http://axialcorps.com/2013/07/11/page-object-model-testing-axial-style-part-2/)
@@ -69,7 +74,9 @@ class loginPage(Page):
     self.find_element(*self._submit_loc).click()
 ```
 
-####full ex. includes:
+####ex. full login test
+
+#####includes:
 - **Base Class** from which all page models can inherit
 - **LoginPage Class** to model the login page
 - **test method** can user login?
