@@ -215,14 +215,14 @@ $ pyton -m doctest doctest-drawShapes.txt
 ####run doctests with NOSE and py.test
 - **nose** and **py.test** is a 3rd party test runner with doctest support
 
-###[[unittest]] - rates its own page
+####[[unittest]] - rates its own page
 
-###[[nose]] - also rates its own page
+####[[nose]] - also rates its own page
 
 _______________
 
-###pytest
-- Third-party unit test framework (like nose) with a lighter-weight syntax for writing tests.
+####[[pytest]]
+
 
 _______________
 
