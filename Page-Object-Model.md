@@ -183,18 +183,33 @@ if __name__ == '__main__':
     - reasons for failure are numerous but are not connected to the test logic itself.
 ```python
 driver = webdriver.Firefox()
+
+# create an instance of the LoginPage Class by passing the active webdriver object
 login_page = LoginPage(driver)
-login_page.open
+
+login_page.open     # call upon the base class
 login_page.type_email('jay.party@argos.com')
 login_page.type_password('8675309')
 login_page.submit()
+
+# test that we've progressed beyond the login page
 assert not login_page.on_page(), 'Coundn't get past the login page!'
 
 # alternatively, these parameters can be passed in from main() to test_login method
 ```
 
+####ReUse Base Class Functionality
+- login_page used it, now let download_page object use it too
+```python
+# create an instance of the DownloadFilePage Class
+download_page = DownloadFilePage(driver)
 
+# Call upon the base class
+download_page.open() 
 
+# Call a unique Page Object action
+download_page.download()
+```
 _______________________
 
 [AxialCorps test automation tutorials]:http://axialcorps.com/2013/07/11/page-object-model-testing-axial-style-part-2/
