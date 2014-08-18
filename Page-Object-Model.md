@@ -177,6 +177,23 @@ if __name__ == '__main__':
 
 ```   
 
+####Test Logic + Page Object
+- test user login.  Assume:
+  - if user with valid credentials submits form and does not proceed, then login is broken.
+    - reasons for failure are numerous but are not connected to the test logic itself.
+```python
+driver = webdriver.Firefox()
+login_page = LoginPage(driver)
+login_page.open
+login_page.type_email('jay.party@argos.com')
+login_page.type_password('8675309')
+login_page.submit()
+assert not login_page.on_page(), 'Coundn't get past the login page!'
+
+# alternatively, these parameters can be passed in from main() to test_login method
+```
+
+
 
 _______________________
 
