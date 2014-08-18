@@ -216,14 +216,32 @@ download_page.download()
 - **how can a test case implicitly include common test logic?**
 - ans:  use **pytest** to automatically log users in before executing each test case
 
+####Add jQuery Selectors to Selenium with Sizzle
+- Sizzle:  a pure-JavaScript CSS selector engine desgined to be easily dropped into a host library
+- use the Sizzle Library: Select Web Elements with JQuery and CSS3 selectors
+- [Sizzle Tutorial](http://germanrumm.eu/how-to-add-jquery-sizzle-selectors-to-selenium/)
+- [Download Sizzle](http://sizzlejs.com)
 
-####Credits:
+___________________________
+
+####Credits and Tutorials:
+
+#####From Axial:
 - [The Axial Corps of Engineers] - Factum non Verbum
-  - More from Axial:
-    - [The Case for StyleGuides + class spokes for more agile development](http://axialcorps.com/2014/07/16/styleguides_class_spokes_for_agile_development/)
-    - [Flask Over Django](http://axialcorps.com/2013/08/06/why-we-build-new-products-in-flask/)
-    - [Building a Data Pipeline from Scratch](http://www.hakkalabs.co/articles/building-data-pipeline-scratch) - vid and article from Hakka Labs
-    - 
+- [Selenium for Automation - Testing Axial-Style pt1](http://axialcorps.com/2013/05/21/selenium-for-automation-testing-axial-style-part-1/)
+- [Page Object Model - Testing Axial-Style pt2](http://axialcorps.com/2013/07/11/page-object-model-testing-axial-style-part-2/)
+- [The Case for StyleGuides + class spokes for more agile development](http://axialcorps.com/2014/07/16/styleguides_class_spokes_for_agile_development/)
+
+#####Advanced Python    
+- [Flask Over Django](http://axialcorps.com/2013/08/06/why-we-build-new-products-in-flask/)
+- [Building a Data Pipeline from Scratch](http://www.hakkalabs.co/articles/building-data-pipeline-scratch) - vid and article from Hakka Labs 
+- [An Intro to Parallel Programming](http://sebastianraschka.com/Articles/2014_multiprocessing_intro.html?utm_content=buffer94dba&utm_medium=social&utm_source=twitter.com&utm_campaign=buffer) - using Python's **multiprocessing** module
+- [Intro to Python for Machine Learning](http://sebastianraschka.com/Articles/2014_scikit_dataprocessing.html?utm_content=buffer06a54&utm_medium=social&utm_source=twitter.com&utm_campaign=buffer)
+
+#####Misc
+- [For Developers, a Little UX can Go a Long Way](http://uxmag.com/articles/for-developers-a-little-ux-can-go-a-long-way?utm_content=bufferf3d94&utm_medium=social&utm_source=twitter.com&utm_campaign=buffer) - great article about the evolution of software development, the legit rise of UX/UI Designers, and the end of the developer's reign
+- [The UX HoneyComb Graphic](http://semanticstudios.com/publications/semantics/images/honeycombbig.jpg)
+- [The Evolution of Software Development](http://uxmag.com/sites/default/files/uploads/banerjee-a-little-ux-for-developers/evolution-of-software-development.jpg)
 
 _______________________
 
