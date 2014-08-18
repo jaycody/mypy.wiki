@@ -248,6 +248,9 @@ ___________________________
 - [The Evolution of Software Development](http://uxmag.com/sites/default/files/uploads/banerjee-a-little-ux-for-developers/evolution-of-software-development.jpg)
 
 
+
+_______________________
+
 #####'Testing software is reducible to the Halting Problem.  No software program, no matter how small, can be proven (or tested) to show that it will 'always' work as expected.'   - The Axial Corps
 _______________________
 
