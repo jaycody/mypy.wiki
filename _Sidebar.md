@@ -28,6 +28,8 @@
 * [[selenium webdriver]]
   * [locating elements]
   * [best practices]
+* [[Page Object Model]]
+  * [full ex]
 * [[style guide]]
 * [[misc]]
   * [Big-O Notation]
@@ -42,7 +44,7 @@
 * [[references]]
 
 
-
+[full ex]:(https://github.com/jayjaycody/mypy/wiki/Page-Object-Model#full-ex-includes)
 [best practices]:https://github.com/jayjaycody/mypy/wiki/selenium-webdriver#best-practices
 [locating elements]:https://github.com/jayjaycody/mypy/wiki/selenium-webdriver#locating-elements
 [Trace Control Flow]:https://github.com/jayjaycody/mypy/wiki/unittest#tracing-control-flow----traceflow
