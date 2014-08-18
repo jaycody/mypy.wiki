@@ -211,12 +211,12 @@ download_page.open()
 download_page.download()
 ```
 
-####Implicitly Include Common Test Logic (i.e. login)
+####pytest:  Implicitly Include Common Test Logic (i.e. login)
 - each test may require successful login before proceeding, but successful login **does not require** each test case to explicitly instantiate, open and submit the login page!!!
 - **how can a test case implicitly include common test logic?**
 - ans:  use **pytest** to automatically log users in before executing each test case
 
-####Add jQuery Selectors to Selenium with Sizzle
+####Sizzle:  Add jQuery Selectors to Selenium
 - Sizzle:  a pure-JavaScript CSS selector engine desgined to be easily dropped into a host library
 - use the Sizzle Library: Select Web Elements with JQuery and CSS3 selectors
 - [Sizzle Tutorial](http://germanrumm.eu/how-to-add-jquery-sizzle-selectors-to-selenium/)
@@ -224,12 +224,16 @@ download_page.download()
 
 ___________________________
 
-####Credits and Tutorials:
+####Sources:
 
 #####From Axial:
 - [The Axial Corps of Engineers] - Factum non Verbum
-- [Selenium for Automation - Testing Axial-Style pt1](http://axialcorps.com/2013/05/21/selenium-for-automation-testing-axial-style-part-1/)
-- [Page Object Model - Testing Axial-Style pt2](http://axialcorps.com/2013/07/11/page-object-model-testing-axial-style-part-2/)
+- [Selenium for Automation - Testing Axial-Style pt1]
+- [The Page Object Model - Testing Axial-Style pt2]
+- [Pytest - Testing Axial-Style pt3] - configuring automated test suites to incorporate page object models!
+- [Test Data Generation]
+  - 'Testing software is reducible to the Halting Problem.  No software program, no matter how small, can be proven (or tested) to show that it will 'always' work as expected.'
+  - **Data-Driven Automation** by Axial Corps
 - [The Case for StyleGuides + class spokes for more agile development](http://axialcorps.com/2014/07/16/styleguides_class_spokes_for_agile_development/)
 
 #####Advanced Python    
@@ -243,9 +247,16 @@ ___________________________
 - [The UX HoneyComb Graphic](http://semanticstudios.com/publications/semantics/images/honeycombbig.jpg)
 - [The Evolution of Software Development](http://uxmag.com/sites/default/files/uploads/banerjee-a-little-ux-for-developers/evolution-of-software-development.jpg)
 
+
+#####'Testing software is reducible to the Halting Problem.  No software program, no matter how small, can be proven (or tested) to show that it will 'always' work as expected.'   - The Axial Corps
 _______________________
 
 
 [The Axial Corps of Engineers]:http://axialcorps.com/axialcorps/
 [AxialCorps test automation tutorials]:http://axialcorps.com/2013/07/11/page-object-model-testing-axial-style-part-2/
 [page_object_model.py]:https://gist.github.com/axialmarketsteve/5919625
+
+[Selenium for Automation - Testing Axial-Style pt1]:http://axialcorps.com/2013/05/21/selenium-for-automation-testing-axial-style-part-1/
+[The Page Object Model - Testing Axial-Style pt2]:http://axialcorps.com/tag/selenium/
+[Pytest - Testing Axial-Style pt3]:http://axialcorps.com/2014/01/07/pytest-testing-axial-style-part-3/
+[Test Data Generation]:http://axialcorps.com/2014/05/28/test-data-generation/
