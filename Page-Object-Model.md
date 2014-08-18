@@ -210,7 +210,24 @@ download_page.open()
 # Call a unique Page Object action
 download_page.download()
 ```
+
+####Implicitly Include Common Test Logic (i.e. login)
+- each test may require successful login before proceeding, but successful login **does not require** each test case to explicitly instantiate, open and submit the login page!!!
+- **how can a test case implicitly include common test logic?**
+- ans:  use **pytest** to automatically log users in before executing each test case
+
+
+####Credits:
+- [The Axial Corps of Engineers] - Factum non Verbum
+  - More from Axial:
+    - [The Case for StyleGuides + class spokes for more agile development](http://axialcorps.com/2014/07/16/styleguides_class_spokes_for_agile_development/)
+    - [Flask Over Django](http://axialcorps.com/2013/08/06/why-we-build-new-products-in-flask/)
+    - [Building a Data Pipeline from Scratch](http://www.hakkalabs.co/articles/building-data-pipeline-scratch) - vid and article from Hakka Labs
+    - 
+
 _______________________
 
+
+[The Axial Corps of Engineers]:http://axialcorps.com/axialcorps/
 [AxialCorps test automation tutorials]:http://axialcorps.com/2013/07/11/page-object-model-testing-axial-style-part-2/
 [page_object_model.py]:https://gist.github.com/axialmarketsteve/5919625
