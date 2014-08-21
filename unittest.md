@@ -1,8 +1,11 @@
 > the unittest test framework is Python's xUnit / JUnit style framework
 _____________________
 
-#####notes from Brian Okken's [unittest introduction](http://pythontesting.net/framework/unittest/unittest-introduction/)
+#####sources: 
+- Brian Okken's [unittest introduction](http://pythontesting.net/framework/unittest/unittest-introduction/)
+- [Python Testing Fundamentals](https://www.youtube.com/watch?v=jTJHQ-zQMk4) - basics of unittest, assert, and doctest
 
+#####unittest?
 - the Python unit testing framework (sometimes referred to as 'PyUnit', is a Python version of JUnit, by Kent Beck and Erich Gamma.  JUnit is, in turn, a Java version of Kent's Smalltalk testing framework.
 - formerly knowns as **PyUnit**
 - features:
