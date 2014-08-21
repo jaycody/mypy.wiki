@@ -226,6 +226,11 @@ ___________________________
 
 ####Sources:
 
+#####Page Object Model:
+- [Martin Fowler's article](http://martinfowler.com/bliki/PageObject.html)
+  - A page object wraps an HTML page, or fragment, with an application-specific API, allowing you to manipulate page elements without digging around in the HTML.
+- [Page Objects on Selenium wiki](https://code.google.com/p/selenium/wiki/PageObjects)
+
 #####From Axial:
 - [The Axial Corps of Engineers] - Factum non Verbum
 - [Selenium for Automation - Testing Axial-Style pt1]
