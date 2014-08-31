@@ -3,12 +3,15 @@
 * [[python gongfu]]  
 * [[pyhelp]]
   - [strings](https://github.com/jayjaycody/mypy/wiki/pyhelp#strings)
-    - [method summary](https://github.com/jayjaycody/mypy/wiki/pyhelp#string-methods-summarized)
+    - [method summary]
+    - [unicode]
   - [lists](https://github.com/jayjaycody/mypy/wiki/pyhelp#lists)
   - [dicts](https://github.com/jayjaycody/mypy/wiki/pyhelp#dicts)
     - [sort by value](https://github.com/jayjaycody/mypy/wiki/pyhelp#sort-dict-by-value)
   - [[tuples]]
   - [file objects](https://github.com/jayjaycody/mypy/wiki/pyhelp#file-objects)
+    - [Read a File]
+    - [Don't Slurp]
 * [[docstring]]
 * [[python testing]]
   * [exceptions]
@@ -44,6 +47,10 @@
 * [[references]]
 
 
+[method summary]:pyhelp#string-methods-summarized
+[unicode]:pyhelp#unicode
+[Read a File]
+[Don't Slurp]
 [full ex]:(https://github.com/jayjaycody/mypy/wiki/Page-Object-Model#full-ex-includes)
 [best practices]:https://github.com/jayjaycody/mypy/wiki/selenium-webdriver#best-practices
 [locating elements]:https://github.com/jayjaycody/mypy/wiki/selenium-webdriver#locating-elements
