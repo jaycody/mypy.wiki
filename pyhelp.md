@@ -376,11 +376,22 @@ del d['key1']
 ________________________________
 
 ###file objects:
+
+#####Create File Object
 ```python
 fileObject = open("filename.txt", 'r' | 'w' ) 
 ```
 
-#####Print Each Line, List all Lines, or String All words
+#####Read a File
+- Reads ALL LINES at once
+- **returns a string of all words**
+```python
+f = open('/path/to/file', 'r+')
+stringOfContents = f.read()          # Retuns file as one long string
+```
+
+#####Iterate through File Object
+- Print Each Line, List all Lines, or String All words
 - open file and print each line
 ```python
 f = open('filename.txt', 'r')
@@ -388,47 +399,56 @@ for line in f:
 	print line    # Prints each line in the file
 ```
 
-- Reads EACH LINE and returns a list of all lines.
+#####Read EACH LINE of a file
+- returns a list of all lines.
 ```python
+f = open('/path/to/file', 'r+')
 listOfLines = f.readlines()     # Returns list of lines
 ```
 
-- Reads ALL LINES and **returns a string of all words**
+#####Read Using 'with' Command
+- ensures the file is properly closed in all cases
 ```python
-stringOfEntireText = f.read()          # Retuns file as one long string
+with open('/path/to/file', 'r+') as f:
+  contents = f.read()
+# do more stuff
 ```
 
-- close a file object:
+#####close a file object:
 ```python
 fileOjbect.close()
 ```
 
 #####Don't Slurp
+- UNIX Filters instead
+- the elegant way to read a file in python
 - from [Don't Slurp: How to Read Files in Python]
 - here's the common way of reading files in python:  **SLURPING**
 ```python
-# common method of file reading  in python
+# 'slurping' method of file reading  in python
 f = open('path/to/file', 'r+')
 contents = f.read()
-```
-- slightly improved method using **with** command to ensure the file is properly closed
-```python
-# slight improvement to common method for reading files in python
-with open('path/to/file', 'r+') as f:
-     contents = f.read()
-# do more stuff
 ```
 - problems with **SLURPING**:
   1. it is memory inefficient
   2. it's slower than processing the data b/c it waits for everything to be read first before doing anything to it.
 - **FILTER** - a better way to **SLURP**
-  - a UNIX filter is a program that reads from stdin and writes to stdout.  Filters are usually written in such a way that you can either read from stdin, or read from 1 or more files passed on the command line.
+  - a [UNIX filter] is a program that reads from stdin and writes to stdout.  Filters are usually written in such a way that you can either read from stdin, or read from 1 or more files passed on the command line.
   - examples of UNIX filters:  grep, see, awk, cut, cat, wc, and sh
-- wr
+- tutorial [Don't Slurp: How to Read Files in Python]
+```unix
+# a simple filter that prepends line numbers
+import sys
+lineno = 0
+# this reads in one line at a time from stdin
+for line in sys.stdin:
+    lineno += 1
+    print '{:>6} {}'.format(lineno, line[:-1])
+```
 
 
 
 --------------------------------
 
-
+[UNIX filter]:http://en.wikipedia.org/wiki/Filter_(Unix)
 [Don't Slurp: How to Read Files in Python]:http://axialcorps.com/2013/09/27/dont-slurp-how-to-read-files-in-python/
