@@ -49,8 +49,8 @@
 
 [method summary]:pyhelp#string-methods-summarized
 [unicode]:pyhelp#unicode
-[Read a File]
-[Don't Slurp]
+[Read a File]pyhelp#read-a-file
+[Don't Slurp]pyhelp#dont-slurp
 [full ex]:(https://github.com/jayjaycody/mypy/wiki/Page-Object-Model#full-ex-includes)
 [best practices]:https://github.com/jayjaycody/mypy/wiki/selenium-webdriver#best-practices
 [locating elements]:https://github.com/jayjaycody/mypy/wiki/selenium-webdriver#locating-elements
