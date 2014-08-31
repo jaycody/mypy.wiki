@@ -403,4 +403,32 @@ stringOfEntireText = f.read()          # Retuns file as one long string
 fileOjbect.close()
 ```
 
+#####Don't Slurp
+- from [Don't Slurp: How to Read Files in Python]
+- here's the common way of reading files in python:  **SLURPING**
+```python
+# common method of file reading  in python
+f = open('path/to/file', 'r+')
+contents = f.read()
+```
+- slightly improved method using **with** command to ensure the file is properly closed
+```python
+# slight improvement to common method for reading files in python
+with open('path/to/file', 'r+') as f:
+     contents = f.read()
+# do more stuff
+```
+- problems with **SLURPING**:
+  1. it is memory inefficient
+  2. it's slower than processing the data b/c it waits for everything to be read first before doing anything to it.
+- **FILTER** - a better way to **SLURP**
+  - a UNIX filter is a program that reads from stdin and writes to stdout.  Filters are usually written in such a way that you can either read from stdin, or read from 1 or more files passed on the command line.
+  - examples of UNIX filters:  grep, see, awk, cut, cat, wc, and sh
+- wr
+
+
+
 --------------------------------
+
+
+[Don't Slurp: How to Read Files in Python]:http://axialcorps.com/2013/09/27/dont-slurp-how-to-read-files-in-python/
