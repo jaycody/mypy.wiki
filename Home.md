@@ -1,16 +1,16 @@
-###mypy wiki
+### mypy wiki
 >because the README was too long
 _________________________
 
-####[[python gongfu]]  
-####[[pyhelp]]
-####[[docstring]]
-####[[python testing]]
-####[[unittest]]  
-####[[selenium webdriver]]
-####[[style guide]]
-####[[misc]]
-####[[references]]
+#### [[python gongfu]]  
+#### [[pyhelp]]
+#### [[docstring]]
+#### [[python testing]]
+#### [[unittest]]  
+#### [[selenium webdriver]]
+#### [[style guide]]
+#### [[misc]]
+#### [[references]]
 
 
 [RIDE]:https://github.com/robotframework/RIDE
