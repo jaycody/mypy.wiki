@@ -1,4 +1,4 @@
-##pyhelp
+## pyhelp
 >quick reference for standard syntax
 ____________________
 
@@ -12,7 +12,7 @@ ____________________
 ________________________________
 
 
-###Make Python Script Executable from anywhere:
+### Make Python Script Executable from anywhere:
 1. make script executable: 
 ```cmi
 chmod +x myscript.py
@@ -25,12 +25,12 @@ chmod +x myscript.py
 #! /usr/bin/env python"
 ```
 
-###strings:
+### strings:
 ```python
 s = ""
 ```
 
-####string funcitons:  (strip, split, replace, upper, lower)
+#### string funcitons:  (strip, split, replace, upper, lower)
 - Strips whitespace from begining and end.  **Returns new string**
 ```python
 newString = s.strip() 
@@ -59,7 +59,7 @@ newString = s.lower()
 newString = s.upper()
 ```
 
-####search within a string
+#### search within a string
 - **returns index** locating the first letter of sub string 
 ```python
 index = s.find('foo')  						# returns -1 if not found
@@ -71,7 +71,7 @@ if "foo" in s:
 	# do this
 ```
 
-####slice syntax
+#### slice syntax
 >a handy way to refer to sub-parts of sequences -- typically strings and lists.
 
 - between index range
@@ -134,7 +134,7 @@ newString = string[5:9] + otherString[0:2]
 originalString = string[:n] + string [n:]
 ```
 
-####String Methods Summarized:
+#### String Methods Summarized:
 - s.lower(), s.upper() -- returns the lowercase or uppercase version of the string
 - s.strip() -- returns a string with whitespace removed from the start and end
 - s.isalpha()/s.isdigit()/s.isspace()... -- tests if all the string chars are in the various character classes
@@ -146,7 +146,7 @@ originalString = string[:n] + string [n:]
 - s.join(list) -- opposite of split(), joins the elements in the given list together using the string as the delimiter. e.g. '---'.join(['aaa', 'bbb', 'ccc']) -> aaa---bbb---ccc
 
 
-####Unicode
+#### Unicode
 - regular python strings are **NOT** unicode, they are just plain bytes.  
 - to create a unicode string, use the prefix 'u' on the string literal
 ```python
@@ -176,12 +176,12 @@ backToUstring = unicode(plainBytes, 'utf-8')       # unicode(s, encoding)
 ------------------------------------
 
 
-###lists:
+### lists:
 ```python
 list = []
 ```
 
-#####query a list:
+##### query a list:
 ```python
 getElement = list[index]           # returns element from specified index
 
@@ -193,7 +193,7 @@ getSliceOfList = list[0:10]        # returns list sliced from range
 
 ```
 
-#####replace elements in list:
+##### replace elements in list:
 ```python
 list[index] = element    # replaces single element at specified location in list  
 
@@ -201,7 +201,7 @@ list[0:5] = element      # replaces all elements in index range with values from
 				      
 ```
 
-#####add elements to list (insert, extend, append):
+##### add elements to list (insert, extend, append):
 ```python
 list.insert(index, element) # Inserts element.  Changes the list by adding item to specific spot
  							# Does not replace element.  Does not return list
@@ -212,7 +212,7 @@ list1.extend(list2)         # Extends list1 by list2.  Does not return list
 list.append(element)        # Adds element to end of list.  Does not return a list
 ```
 
-#####remove elements from list:
+##### remove elements from list:
 ```python
 del list[index]             # Deletes element at specific index
 
@@ -223,25 +223,25 @@ list.remove(element)        # Removes FIRST instance of element.  does not retur
 element = list.pop(index)   # FINDS, REMOVES, and RETURNS item at index foo  returns items
 ```
 
-#####reverse list:
+##### reverse list:
 ```python
 list.reverse()              # Permanently reverses list.  Does NOT return new list.
 ```
 
 
-#####join ==> glues together the elements of a list into a single string
+##### join ==> glues together the elements of a list into a single string
 ```python
 stringedElements = " ".join(list)      # returns a string made by joining the string elements together with whatever's in quotes
 ```
 
-#####split ==> splits a single string into elements of a list, returns a list of the individual parts
+##### split ==> splits a single string into elements of a list, returns a list of the individual parts
 ```python
 listOfElements = stringFoo.split(":")  # splits a string and returns a list of individual items from that string
 
 listOfWords = stringBar.split()        # empty set splits at blank spaces returns list
 ```
 
-#####sort list
+##### sort list
 - sort alphanumerically  (ascending or reversed)
 ```python
 sortedList = sorted(listToSort)                         # returns new list
@@ -267,13 +267,13 @@ def myFunction(x):
 customSortedList = sorted(listToSort, key = myFunction(10))
 ```
 
-#####iteratate through list:
+##### iteratate through list:
 ```python
 for element in list:
 	# do this to each
 ```
 
-#####search through list:
+##### search through list:
 ```python
 if element in list: 
 	# then do this
@@ -281,14 +281,14 @@ if element in list:
 
 ----------------------------------------
 
-###dicts:
+### dicts:
 ```python
 d = {}
 # or
 d = dict(key1=1, key2=2)
 ```
 
-#####list keys, values or key/value pairs:
+##### list keys, values or key/value pairs:
 ```python
 listKeys = d.keys()        # returns list of keys
 
@@ -297,17 +297,17 @@ listValues = d.values()    # returns list of values
 listPairs = d.items()      # returns list of key/value tuples
 ```
 
-#####assign value to key:
+##### assign value to key:
 ```python
 d['key'] = value           # Creates new key or overwrites existing key
 ```
 
-#####query key's value:
+##### query key's value:
 ```python
 value = d['key']           # retuns value for specified key
 ```
 
-#####iterate through dict:
+##### iterate through dict:
 - Iterates through keys  
 ```python
 for key in d.keys():  
@@ -341,13 +341,13 @@ for k, v in d.items():
 	print k, '>', v
 ```
 
-#####Sort dict by VALUE!!
+##### Sort dict by VALUE!!
 ```python
 for key in sorted(d.keys(), key=d.get):
   print key, '= ', d[key]
 ```
 
-#####query to avoid 'KeyError' in abscence of key
+##### query to avoid 'KeyError' in abscence of key
 - Regular query throws 'KeyError:' when key is missing
 ```python
 value = d['z'] 				# Triggers KeyError
@@ -368,21 +368,21 @@ if 'z' in d: 				# Checks for key first
 value = d.get('z')  		# Returns 'None'	  
 ```
 
-#####Deleting keys
+##### Deleting keys
 ```python
 del d['key1']
 ```
 
 ________________________________
 
-###file objects:
+### file objects:
 
-#####Create File Object
+##### Create File Object
 ```python
 fileObject = open("filename.txt", 'r' | 'w' ) 
 ```
 
-#####Read a File
+##### Read a File
 - Reads ALL LINES at once
 - **returns a string of all words**
 ```python
@@ -390,7 +390,7 @@ f = open('/path/to/file', 'r+')
 stringOfContents = f.read()          # Retuns file as one long string
 ```
 
-#####Iterate through File Object
+##### Iterate through File Object
 - Print Each Line, List all Lines, or String All words
 - open file and print each line
 ```python
@@ -399,14 +399,14 @@ for line in f:
 	print line    # Prints each line in the file
 ```
 
-#####Read EACH LINE of a file
+##### Read EACH LINE of a file
 - returns a list of all lines.
 ```python
 f = open('/path/to/file', 'r+')
 listOfLines = f.readlines()     # Returns list of lines
 ```
 
-#####Read Using 'with' Command
+##### Read Using 'with' Command
 - ensures the file is properly closed in all cases
 ```python
 with open('/path/to/file', 'r+') as f:
@@ -414,12 +414,12 @@ with open('/path/to/file', 'r+') as f:
 # do more stuff
 ```
 
-#####close a file object:
+##### close a file object:
 ```python
 fileOjbect.close()
 ```
 
-#####Don't Slurp
+##### Don't Slurp
 - UNIX Filters instead
 - the elegant way to read a file in python
 - from [Don't Slurp: How to Read Files in Python]
